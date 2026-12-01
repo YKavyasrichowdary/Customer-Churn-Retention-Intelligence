@@ -1,0 +1,2401 @@
+Customer_ID,Tenure_Months,Monthly_Charges,Total_Charges,Contract_Type,Internet_Service,Tech_Support,Payment_Method,Region,Churn
+C00001,7,50.33,352.31,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C00002,56,53.06,2971.36,Two year,DSL,No,Electronic check,East,No
+C00003,48,126.06,6050.88,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00004,32,111.64,3572.48,Month-to-month,DSL,Yes,Card,East,No
+C00005,32,62.94,2014.08,Month-to-month,DSL,Yes,Card,West,No
+C00006,62,64.0,3968.0,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00007,7,46.72,327.04,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C00008,51,30.02,1531.02,Month-to-month,Fiber optic,Yes,Card,West,No
+C00009,15,69.43,1041.45,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C00010,7,50.05,350.35,Month-to-month,DSL,No,Bank transfer,North,No
+C00011,38,70.13,2664.94,Two year,DSL,No,Card,East,No
+C00012,71,36.8,2612.8,Month-to-month,No internet,No,Card,East,No
+C00013,53,55.24,2927.72,Month-to-month,DSL,No,Electronic check,South,No
+C00014,55,75.27,4139.85,Two year,Fiber optic,No,Electronic check,East,No
+C00015,52,80.06,4163.12,Two year,Fiber optic,No,Card,East,No
+C00016,57,81.18,4627.26,One year,Fiber optic,No,Card,North,No
+C00017,37,42.95,1589.15,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00018,10,90.8,908.0,Month-to-month,No internet,No,Bank transfer,South,Yes
+C00019,61,54.4,3318.4,Month-to-month,DSL,No,Bank transfer,North,Yes
+C00020,33,85.92,2835.36,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C00021,37,71.77,2655.49,Month-to-month,Fiber optic,No,Card,West,No
+C00022,27,41.72,1126.44,One year,Fiber optic,Yes,Card,East,No
+C00023,14,65.04,910.56,Month-to-month,No internet,No,Electronic check,South,No
+C00024,67,80.04,5362.68,One year,Fiber optic,No,Electronic check,South,No
+C00025,57,85.49,4872.93,Month-to-month,Fiber optic,No,Card,West,No
+C00026,47,68.9,3238.3,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C00027,29,105.7,3065.3,One year,DSL,Yes,Bank transfer,West,No
+C00028,60,94.17,5650.2,Two year,DSL,Yes,Card,East,No
+C00029,40,66.35,2654.0,Month-to-month,DSL,No,Electronic check,West,Yes
+C00030,32,88.5,2832.0,One year,Fiber optic,No,Card,East,No
+C00031,33,114.54,3779.82,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C00032,17,115.13,1957.21,Month-to-month,No internet,No,Bank transfer,South,No
+C00033,7,44.98,314.86,One year,Fiber optic,Yes,Electronic check,North,Yes
+C00034,40,51.62,2064.8,Month-to-month,Fiber optic,Yes,Card,West,No
+C00035,64,104.67,6698.88,Month-to-month,DSL,No,Card,West,No
+C00036,5,48.72,243.6,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00037,62,42.9,2659.8,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00038,60,61.3,3678.0,Month-to-month,DSL,No,Bank transfer,North,Yes
+C00039,20,81.24,1624.8,Month-to-month,DSL,No,Electronic check,East,No
+C00040,46,69.75,3208.5,Two year,Fiber optic,Yes,Bank transfer,North,No
+C00041,12,57.69,692.28,One year,Fiber optic,No,Card,East,No
+C00042,55,57.17,3144.35,Month-to-month,DSL,No,Bank transfer,South,Yes
+C00043,51,56.33,2872.83,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C00044,26,52.65,1368.9,One year,Fiber optic,No,Electronic check,West,No
+C00045,5,122.2,611.0,Month-to-month,DSL,No,Electronic check,North,No
+C00046,70,78.55,5498.5,Month-to-month,DSL,No,Card,South,No
+C00047,33,91.51,3019.83,One year,No internet,No,Bank transfer,West,No
+C00048,65,61.24,3980.6,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00049,49,67.91,3327.59,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C00050,57,56.3,3209.1,Month-to-month,DSL,No,Electronic check,North,No
+C00051,55,18.0,990.0,Month-to-month,DSL,No,Electronic check,South,Yes
+C00052,15,41.68,625.2,Month-to-month,Fiber optic,Yes,Card,North,Yes
+C00053,27,32.17,868.59,Two year,DSL,Yes,Card,North,No
+C00054,34,22.5,765.0,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C00055,36,45.7,1645.2,One year,DSL,Yes,Electronic check,North,No
+C00056,4,101.15,404.6,One year,DSL,No,Electronic check,West,No
+C00057,40,71.02,2840.8,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C00058,12,100.39,1204.68,Month-to-month,No internet,Yes,Bank transfer,South,Yes
+C00059,54,81.04,4376.16,Month-to-month,No internet,No,Electronic check,South,No
+C00060,50,89.22,4461.0,One year,Fiber optic,Yes,Electronic check,West,Yes
+C00061,67,52.18,3496.06,Month-to-month,Fiber optic,No,Card,West,No
+C00062,54,83.53,4510.62,One year,DSL,No,Card,North,No
+C00063,27,88.03,2376.81,Two year,Fiber optic,Yes,Bank transfer,East,No
+C00064,70,59.31,4151.7,One year,Fiber optic,No,Bank transfer,South,No
+C00065,30,84.31,2529.3,Two year,Fiber optic,No,Card,West,No
+C00066,24,84.46,2027.04,One year,No internet,No,Card,West,No
+C00067,66,59.91,3954.06,Two year,Fiber optic,No,Card,East,No
+C00068,27,47.3,1277.1,Two year,DSL,No,Card,East,No
+C00069,6,45.95,275.7,One year,Fiber optic,No,Bank transfer,North,No
+C00070,34,73.9,2512.6,One year,Fiber optic,Yes,Electronic check,West,No
+C00071,58,79.19,4593.02,Two year,No internet,No,Card,East,No
+C00072,14,54.56,763.84,Month-to-month,Fiber optic,Yes,Card,South,Yes
+C00073,34,72.58,2467.72,One year,Fiber optic,No,Card,North,No
+C00074,10,84.55,845.5,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C00075,50,85.6,4280.0,Two year,DSL,No,Bank transfer,South,No
+C00076,35,106.14,3714.9,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00077,24,100.09,2402.16,One year,Fiber optic,Yes,Card,South,No
+C00078,17,49.97,849.49,One year,Fiber optic,No,Electronic check,North,No
+C00079,41,109.04,4470.64,Two year,Fiber optic,No,Card,South,No
+C00080,49,60.32,2955.68,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00081,68,94.99,6459.32,One year,DSL,No,Electronic check,West,No
+C00082,32,73.5,2352.0,One year,Fiber optic,Yes,Bank transfer,South,No
+C00083,12,62.93,755.16,Two year,Fiber optic,No,Electronic check,West,No
+C00084,60,32.23,1933.8,Two year,DSL,Yes,Electronic check,North,No
+C00085,46,68.23,3138.58,One year,DSL,Yes,Bank transfer,West,No
+C00086,51,37.69,1922.19,One year,Fiber optic,No,Electronic check,West,No
+C00087,8,93.28,746.24,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C00088,23,105.37,2423.51,Two year,Fiber optic,Yes,Bank transfer,East,No
+C00089,56,54.47,3050.32,Month-to-month,No internet,Yes,Bank transfer,South,No
+C00090,60,78.64,4718.4,One year,Fiber optic,No,Bank transfer,West,No
+C00091,32,56.04,1793.28,One year,Fiber optic,Yes,Card,North,No
+C00092,58,58.17,3373.86,Month-to-month,Fiber optic,Yes,Card,West,No
+C00093,61,89.04,5431.44,Month-to-month,Fiber optic,Yes,Card,West,No
+C00094,28,71.15,1992.2,Month-to-month,Fiber optic,Yes,Card,South,No
+C00095,65,110.27,7167.55,Two year,Fiber optic,Yes,Electronic check,South,No
+C00096,21,61.39,1289.19,Month-to-month,DSL,No,Card,East,No
+C00097,18,93.99,1691.82,Month-to-month,DSL,Yes,Electronic check,North,No
+C00098,50,74.14,3707.0,One year,DSL,No,Bank transfer,West,No
+C00099,46,89.51,4117.46,Month-to-month,DSL,No,Bank transfer,North,No
+C00100,11,62.16,683.76,Two year,Fiber optic,No,Card,North,No
+C00101,60,70.91,4254.6,Month-to-month,No internet,No,Electronic check,East,No
+C00102,15,69.46,1041.9,Month-to-month,DSL,No,Bank transfer,South,Yes
+C00103,58,53.61,3109.38,Month-to-month,DSL,No,Bank transfer,North,No
+C00104,1,86.57,86.57,Month-to-month,DSL,No,Bank transfer,West,No
+C00105,58,86.31,5005.98,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00106,57,85.06,4848.42,One year,Fiber optic,No,Bank transfer,North,No
+C00107,57,105.81,6031.17,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00108,48,103.89,4986.72,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C00109,34,63.75,2167.5,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00110,51,80.21,4090.71,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00111,20,58.28,1165.6,Two year,Fiber optic,Yes,Card,West,No
+C00112,57,72.51,4133.07,Month-to-month,No internet,No,Electronic check,West,No
+C00113,41,58.81,2411.21,Two year,DSL,Yes,Card,North,No
+C00114,34,107.64,3659.76,Month-to-month,DSL,Yes,Bank transfer,East,Yes
+C00115,37,80.0,2960.0,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00116,41,67.2,2755.2,Month-to-month,DSL,Yes,Card,East,No
+C00117,3,98.26,294.78,Month-to-month,No internet,No,Card,East,Yes
+C00118,11,24.25,266.75,One year,DSL,Yes,Electronic check,West,Yes
+C00119,18,27.69,498.42,Month-to-month,DSL,No,Electronic check,South,No
+C00120,9,89.51,805.59,Month-to-month,Fiber optic,No,Card,North,No
+C00121,32,73.33,2346.56,One year,Fiber optic,No,Bank transfer,East,No
+C00122,49,77.51,3797.99,One year,DSL,No,Card,East,No
+C00123,48,42.82,2055.36,Two year,No internet,No,Bank transfer,West,No
+C00124,34,71.49,2430.66,Two year,Fiber optic,No,Card,West,No
+C00125,62,116.08,7196.96,One year,Fiber optic,No,Electronic check,South,No
+C00126,41,90.13,3695.33,One year,Fiber optic,No,Bank transfer,West,No
+C00127,6,75.73,454.38,One year,Fiber optic,No,Bank transfer,North,No
+C00128,56,62.34,3491.04,Month-to-month,No internet,No,Electronic check,West,No
+C00129,42,63.32,2659.44,One year,DSL,Yes,Bank transfer,North,No
+C00130,46,25.16,1157.36,Month-to-month,Fiber optic,Yes,Card,East,No
+C00131,41,77.67,3184.47,One year,Fiber optic,No,Bank transfer,East,No
+C00132,40,90.6,3624.0,Two year,Fiber optic,Yes,Electronic check,East,No
+C00133,7,37.34,261.38,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C00134,41,57.45,2355.45,Two year,DSL,Yes,Card,East,No
+C00135,58,46.54,2699.32,Two year,DSL,No,Card,North,No
+C00136,22,50.76,1116.72,Month-to-month,DSL,Yes,Card,East,Yes
+C00137,44,73.18,3219.92,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00138,3,26.14,78.42,Two year,DSL,Yes,Card,East,No
+C00139,26,85.51,2223.26,Two year,DSL,Yes,Electronic check,South,No
+C00140,32,88.58,2834.56,Month-to-month,Fiber optic,No,Card,North,No
+C00141,71,66.48,4720.08,Month-to-month,DSL,No,Bank transfer,East,Yes
+C00142,16,18.0,288.0,One year,DSL,No,Electronic check,North,No
+C00143,20,50.08,1001.6,Month-to-month,DSL,No,Bank transfer,South,No
+C00144,30,99.12,2973.6,Month-to-month,Fiber optic,Yes,Card,East,No
+C00145,72,18.0,1296.0,Month-to-month,Fiber optic,No,Card,West,No
+C00146,62,64.35,3989.7,Month-to-month,DSL,No,Card,South,Yes
+C00147,3,46.04,138.12,One year,Fiber optic,Yes,Electronic check,South,No
+C00148,17,89.7,1524.9,One year,Fiber optic,No,Card,South,No
+C00149,60,57.15,3429.0,One year,DSL,No,Card,East,No
+C00150,5,80.89,404.45,One year,Fiber optic,No,Electronic check,North,No
+C00151,62,84.44,5235.28,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00152,21,112.4,2360.4,Month-to-month,No internet,No,Electronic check,West,No
+C00153,67,67.54,4525.18,Month-to-month,DSL,No,Card,North,No
+C00154,22,80.27,1765.94,Month-to-month,DSL,Yes,Bank transfer,West,Yes
+C00155,32,39.33,1258.56,Month-to-month,DSL,Yes,Card,East,No
+C00156,48,98.19,4713.12,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00157,10,55.27,552.7,Month-to-month,Fiber optic,No,Card,East,No
+C00158,41,59.66,2446.06,Month-to-month,DSL,No,Electronic check,West,Yes
+C00159,37,71.51,2645.87,One year,Fiber optic,Yes,Bank transfer,East,No
+C00160,57,37.62,2144.34,One year,Fiber optic,No,Card,West,No
+C00161,72,77.03,5546.16,Two year,Fiber optic,Yes,Electronic check,South,No
+C00162,48,93.28,4477.44,One year,DSL,Yes,Card,North,No
+C00163,30,78.44,2353.2,One year,Fiber optic,Yes,Electronic check,East,No
+C00164,30,37.04,1111.2,Month-to-month,DSL,No,Bank transfer,North,No
+C00165,31,69.28,2147.68,One year,Fiber optic,No,Electronic check,North,No
+C00166,59,88.32,5210.88,Month-to-month,DSL,Yes,Card,North,No
+C00167,24,30.68,736.32,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C00168,13,48.36,628.68,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00169,25,91.28,2282.0,Month-to-month,DSL,No,Bank transfer,East,No
+C00170,2,77.94,155.88,Month-to-month,DSL,No,Bank transfer,East,Yes
+C00171,8,81.06,648.48,One year,Fiber optic,Yes,Card,North,Yes
+C00172,7,112.91,790.37,Two year,Fiber optic,No,Card,South,No
+C00173,56,82.31,4609.36,One year,Fiber optic,No,Card,West,No
+C00174,53,86.47,4582.91,One year,Fiber optic,No,Bank transfer,West,No
+C00175,51,131.64,6713.64,Month-to-month,DSL,Yes,Bank transfer,North,No
+C00176,34,67.3,2288.2,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00177,52,54.45,2831.4,One year,DSL,Yes,Electronic check,South,No
+C00178,12,81.41,976.92,Month-to-month,Fiber optic,Yes,Card,South,No
+C00179,65,81.66,5307.9,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C00180,37,60.41,2235.17,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00181,68,49.29,3351.72,Two year,Fiber optic,No,Card,East,No
+C00182,11,122.82,1351.02,One year,Fiber optic,No,Electronic check,West,No
+C00183,36,79.19,2850.84,Month-to-month,No internet,No,Card,West,No
+C00184,51,55.89,2850.39,One year,DSL,No,Card,West,No
+C00185,36,92.15,3317.4,Month-to-month,DSL,Yes,Electronic check,West,No
+C00186,33,69.6,2296.8,Month-to-month,Fiber optic,No,Card,West,No
+C00187,12,66.44,797.28,Month-to-month,Fiber optic,Yes,Card,South,No
+C00188,28,84.37,2362.36,Month-to-month,Fiber optic,No,Card,West,No
+C00189,18,43.58,784.44,One year,Fiber optic,Yes,Card,West,No
+C00190,22,79.76,1754.72,Month-to-month,DSL,No,Card,East,No
+C00191,50,114.09,5704.5,One year,DSL,No,Electronic check,East,No
+C00192,46,82.26,3783.96,Month-to-month,DSL,Yes,Card,West,No
+C00193,44,63.72,2803.68,One year,DSL,Yes,Electronic check,North,No
+C00194,27,60.84,1642.68,One year,Fiber optic,No,Card,North,No
+C00195,70,62.97,4407.9,One year,Fiber optic,Yes,Electronic check,West,No
+C00196,7,66.41,464.87,One year,DSL,Yes,Electronic check,East,No
+C00197,25,63.69,1592.25,Two year,Fiber optic,Yes,Bank transfer,East,No
+C00198,9,92.16,829.44,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C00199,25,33.87,846.75,One year,No internet,No,Card,East,No
+C00200,70,90.96,6367.2,One year,No internet,Yes,Electronic check,North,No
+C00201,27,63.65,1718.55,Month-to-month,DSL,No,Card,South,No
+C00202,66,80.29,5299.14,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C00203,36,47.21,1699.56,Month-to-month,DSL,Yes,Electronic check,South,Yes
+C00204,51,101.23,5162.73,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00205,33,99.4,3280.2,Month-to-month,Fiber optic,No,Card,West,No
+C00206,20,93.11,1862.2,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C00207,56,38.68,2166.08,One year,No internet,Yes,Electronic check,East,No
+C00208,70,90.24,6316.8,Month-to-month,No internet,Yes,Electronic check,North,No
+C00209,19,80.91,1537.29,One year,DSL,Yes,Electronic check,North,No
+C00210,57,36.68,2090.76,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C00211,19,71.47,1357.93,One year,DSL,No,Electronic check,West,No
+C00212,52,80.02,4161.04,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00213,57,84.23,4801.11,Month-to-month,No internet,Yes,Card,East,No
+C00214,33,75.9,2504.7,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C00215,54,78.41,4234.14,One year,Fiber optic,No,Card,East,No
+C00216,20,104.42,2088.4,Month-to-month,DSL,No,Bank transfer,East,Yes
+C00217,6,98.97,593.82,Two year,Fiber optic,Yes,Bank transfer,East,Yes
+C00218,7,18.0,126.0,Month-to-month,DSL,No,Card,North,Yes
+C00219,33,65.02,2145.66,One year,Fiber optic,No,Card,South,No
+C00220,65,68.38,4444.7,Month-to-month,DSL,No,Card,West,No
+C00221,10,33.45,334.5,One year,Fiber optic,No,Bank transfer,South,No
+C00222,33,74.07,2444.31,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00223,51,99.47,5072.97,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C00224,15,48.1,721.5,Month-to-month,Fiber optic,Yes,Card,South,Yes
+C00225,52,79.4,4128.8,Month-to-month,DSL,No,Bank transfer,East,No
+C00226,23,51.85,1192.55,Month-to-month,Fiber optic,Yes,Card,East,No
+C00227,59,57.22,3375.98,Two year,Fiber optic,Yes,Electronic check,East,No
+C00228,42,104.5,4389.0,Month-to-month,DSL,No,Card,West,Yes
+C00229,40,60.06,2402.4,Month-to-month,Fiber optic,No,Card,East,Yes
+C00230,13,82.17,1068.21,Two year,DSL,No,Card,West,No
+C00231,34,30.83,1048.22,Month-to-month,DSL,No,Bank transfer,North,Yes
+C00232,62,112.97,7004.14,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00233,2,85.26,170.52,One year,DSL,Yes,Bank transfer,South,No
+C00234,55,67.99,3739.45,Two year,Fiber optic,No,Bank transfer,East,No
+C00235,36,84.66,3047.76,One year,Fiber optic,No,Electronic check,North,No
+C00236,52,40.98,2130.96,Month-to-month,Fiber optic,No,Card,East,No
+C00237,48,98.02,4704.96,Two year,DSL,Yes,Electronic check,North,No
+C00238,32,64.87,2075.84,Month-to-month,DSL,Yes,Bank transfer,East,No
+C00239,23,67.51,1552.73,Two year,DSL,No,Card,North,No
+C00240,46,61.18,2814.28,Two year,No internet,Yes,Card,North,No
+C00241,11,59.23,651.53,Two year,Fiber optic,Yes,Card,North,No
+C00242,43,87.28,3753.04,Month-to-month,No internet,No,Electronic check,South,No
+C00243,7,77.63,543.41,Month-to-month,DSL,No,Bank transfer,West,No
+C00244,47,86.34,4057.98,One year,No internet,Yes,Bank transfer,West,No
+C00245,46,71.81,3303.26,Month-to-month,No internet,Yes,Bank transfer,North,No
+C00246,7,83.29,583.03,Month-to-month,No internet,Yes,Card,West,Yes
+C00247,55,62.79,3453.45,Two year,Fiber optic,No,Electronic check,East,Yes
+C00248,30,121.05,3631.5,One year,DSL,No,Bank transfer,South,No
+C00249,57,37.51,2138.07,Month-to-month,DSL,Yes,Electronic check,West,Yes
+C00250,3,99.74,299.22,Month-to-month,DSL,Yes,Card,North,No
+C00251,13,102.09,1327.17,Month-to-month,Fiber optic,Yes,Electronic check,North,Yes
+C00252,36,53.25,1917.0,Month-to-month,No internet,Yes,Electronic check,North,No
+C00253,14,121.04,1694.56,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C00254,24,93.9,2253.6,One year,DSL,No,Electronic check,South,Yes
+C00255,48,93.37,4481.76,One year,DSL,Yes,Bank transfer,North,No
+C00256,11,72.62,798.82,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C00257,49,67.22,3293.78,Month-to-month,DSL,No,Electronic check,South,No
+C00258,8,67.39,539.12,One year,Fiber optic,No,Card,East,Yes
+C00259,13,80.59,1047.67,One year,DSL,Yes,Electronic check,West,No
+C00260,43,102.83,4421.69,Two year,DSL,Yes,Electronic check,North,No
+C00261,58,75.99,4407.42,Month-to-month,Fiber optic,Yes,Card,East,No
+C00262,13,51.95,675.35,One year,DSL,Yes,Electronic check,North,No
+C00263,22,90.14,1983.08,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00264,67,92.27,6182.09,Month-to-month,DSL,Yes,Electronic check,South,No
+C00265,72,86.4,6220.8,Two year,No internet,No,Card,West,Yes
+C00266,42,88.4,3712.8,Month-to-month,Fiber optic,No,Card,West,No
+C00267,33,66.04,2179.32,Month-to-month,DSL,Yes,Bank transfer,South,No
+C00268,25,51.56,1289.0,Month-to-month,DSL,Yes,Bank transfer,South,No
+C00269,45,52.9,2380.5,Month-to-month,DSL,Yes,Bank transfer,South,Yes
+C00270,43,36.02,1548.86,Month-to-month,DSL,Yes,Card,South,No
+C00271,22,77.21,1698.62,One year,DSL,No,Electronic check,South,No
+C00272,2,70.16,140.32,Month-to-month,DSL,Yes,Card,East,No
+C00273,11,62.32,685.52,Month-to-month,Fiber optic,No,Card,South,No
+C00274,70,18.0,1260.0,Two year,Fiber optic,No,Bank transfer,West,No
+C00275,31,44.56,1381.36,Month-to-month,No internet,No,Card,South,No
+C00276,35,96.66,3383.1,Two year,Fiber optic,No,Bank transfer,South,Yes
+C00277,34,57.38,1950.92,Month-to-month,DSL,No,Bank transfer,South,No
+C00278,57,79.93,4556.01,One year,Fiber optic,No,Card,East,No
+C00279,5,41.4,207.0,Month-to-month,DSL,No,Electronic check,North,Yes
+C00280,6,103.65,621.9,Two year,DSL,Yes,Electronic check,South,Yes
+C00281,20,68.83,1376.6,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C00282,36,78.38,2821.68,Two year,Fiber optic,Yes,Bank transfer,East,No
+C00283,49,123.17,6035.33,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C00284,36,105.36,3792.96,One year,No internet,No,Electronic check,South,No
+C00285,32,65.26,2088.32,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C00286,68,58.95,4008.6,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00287,12,64.84,778.08,Month-to-month,DSL,No,Card,South,No
+C00288,42,83.22,3495.24,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C00289,40,69.69,2787.6,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00290,35,63.3,2215.5,One year,Fiber optic,Yes,Electronic check,West,No
+C00291,59,104.28,6152.52,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00292,20,69.49,1389.8,Month-to-month,DSL,No,Card,West,Yes
+C00293,69,122.59,8458.71,Month-to-month,No internet,Yes,Card,South,No
+C00294,24,74.0,1776.0,Month-to-month,No internet,No,Card,North,No
+C00295,40,111.28,4451.2,Month-to-month,No internet,Yes,Bank transfer,North,No
+C00296,38,79.86,3034.68,One year,Fiber optic,No,Electronic check,East,Yes
+C00297,62,93.19,5777.78,Month-to-month,Fiber optic,No,Card,East,Yes
+C00298,32,56.06,1793.92,Two year,DSL,No,Card,North,No
+C00299,21,53.22,1117.62,Month-to-month,No internet,No,Bank transfer,West,Yes
+C00300,2,82.11,164.22,Month-to-month,DSL,No,Bank transfer,South,Yes
+C00301,27,93.75,2531.25,Two year,DSL,No,Card,East,Yes
+C00302,60,72.89,4373.4,Month-to-month,DSL,No,Bank transfer,East,No
+C00303,1,43.7,43.7,Month-to-month,DSL,No,Electronic check,East,Yes
+C00304,65,42.07,2734.55,Two year,No internet,No,Card,East,No
+C00305,40,40.6,1624.0,Two year,DSL,No,Card,West,No
+C00306,11,33.11,364.21,One year,Fiber optic,No,Card,East,No
+C00307,22,74.41,1637.02,Month-to-month,Fiber optic,Yes,Card,West,Yes
+C00308,40,96.75,3870.0,One year,DSL,Yes,Bank transfer,West,Yes
+C00309,23,71.7,1649.1,Two year,Fiber optic,Yes,Card,South,No
+C00310,8,22.27,178.16,Two year,No internet,Yes,Bank transfer,East,No
+C00311,48,67.8,3254.4,Month-to-month,DSL,No,Card,North,Yes
+C00312,49,68.42,3352.58,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C00313,9,118.11,1062.99,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C00314,21,39.94,838.74,Month-to-month,DSL,Yes,Card,West,No
+C00315,18,63.41,1141.38,One year,DSL,Yes,Card,East,No
+C00316,48,109.53,5257.44,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00317,53,81.9,4340.7,Month-to-month,No internet,No,Bank transfer,West,No
+C00318,53,84.39,4472.67,Month-to-month,Fiber optic,No,Card,North,No
+C00319,68,74.52,5067.36,Month-to-month,Fiber optic,No,Card,South,Yes
+C00320,56,79.26,4438.56,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00321,24,89.11,2138.64,Month-to-month,DSL,No,Bank transfer,South,No
+C00322,8,54.19,433.52,Month-to-month,DSL,Yes,Card,East,No
+C00323,45,91.32,4109.4,Two year,No internet,Yes,Bank transfer,East,Yes
+C00324,66,41.79,2758.14,Month-to-month,Fiber optic,No,Card,West,No
+C00325,71,79.22,5624.62,Month-to-month,No internet,No,Electronic check,West,No
+C00326,17,75.93,1290.81,Month-to-month,DSL,No,Electronic check,North,No
+C00327,18,58.44,1051.92,Month-to-month,Fiber optic,No,Card,South,No
+C00328,3,71.5,214.5,Month-to-month,Fiber optic,Yes,Card,South,No
+C00329,11,58.3,641.3,Month-to-month,Fiber optic,No,Card,East,Yes
+C00330,40,48.42,1936.8,Month-to-month,No internet,No,Electronic check,South,No
+C00331,40,64.22,2568.8,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00332,27,47.71,1288.17,One year,Fiber optic,Yes,Card,South,No
+C00333,23,79.1,1819.3,Month-to-month,DSL,No,Bank transfer,South,Yes
+C00334,60,46.7,2802.0,Month-to-month,No internet,Yes,Card,West,Yes
+C00335,34,87.66,2980.44,One year,DSL,No,Electronic check,South,No
+C00336,59,46.01,2714.59,Month-to-month,DSL,Yes,Card,North,No
+C00337,70,59.54,4167.8,Month-to-month,Fiber optic,No,Card,South,Yes
+C00338,23,58.26,1339.98,Month-to-month,No internet,Yes,Electronic check,South,No
+C00339,15,101.15,1517.25,Month-to-month,Fiber optic,No,Electronic check,East,No
+C00340,69,79.27,5469.63,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00341,46,67.34,3097.64,Two year,No internet,Yes,Electronic check,East,No
+C00342,21,82.97,1742.37,Two year,Fiber optic,No,Card,South,No
+C00343,45,25.64,1153.8,Two year,Fiber optic,No,Card,East,No
+C00344,38,71.05,2699.9,Month-to-month,DSL,No,Bank transfer,North,Yes
+C00345,66,115.95,7652.7,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C00346,19,74.91,1423.29,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00347,72,73.49,5291.28,Month-to-month,DSL,No,Electronic check,West,No
+C00348,68,84.06,5716.08,Month-to-month,DSL,No,Electronic check,East,No
+C00349,14,91.7,1283.8,Month-to-month,DSL,No,Card,North,Yes
+C00350,12,28.06,336.72,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00351,39,34.99,1364.61,Month-to-month,DSL,Yes,Card,South,Yes
+C00352,4,76.63,306.52,Month-to-month,DSL,No,Bank transfer,East,Yes
+C00353,22,56.27,1237.94,One year,Fiber optic,Yes,Bank transfer,West,No
+C00354,32,100.86,3227.52,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C00355,70,65.07,4554.9,Two year,Fiber optic,Yes,Card,North,No
+C00356,72,29.44,2119.68,Month-to-month,DSL,Yes,Bank transfer,North,Yes
+C00357,11,44.1,485.1,Month-to-month,Fiber optic,No,Card,East,Yes
+C00358,65,18.0,1170.0,Month-to-month,DSL,No,Electronic check,West,Yes
+C00359,7,66.85,467.95,Month-to-month,No internet,Yes,Card,West,No
+C00360,54,67.86,3664.44,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00361,61,62.66,3822.26,Month-to-month,DSL,No,Card,North,No
+C00362,65,95.74,6223.1,One year,Fiber optic,No,Card,East,Yes
+C00363,17,98.37,1672.29,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00364,65,68.25,4436.25,Month-to-month,DSL,No,Electronic check,South,No
+C00365,9,25.04,225.36,Two year,Fiber optic,No,Bank transfer,East,No
+C00366,38,85.58,3252.04,Month-to-month,No internet,No,Electronic check,North,Yes
+C00367,34,84.22,2863.48,One year,DSL,No,Electronic check,West,No
+C00368,23,78.81,1812.63,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C00369,2,93.59,187.18,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00370,56,46.37,2596.72,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00371,25,116.19,2904.75,Month-to-month,No internet,No,Bank transfer,East,No
+C00372,48,50.89,2442.72,One year,DSL,No,Electronic check,West,No
+C00373,30,88.48,2654.4,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00374,27,34.88,941.76,Month-to-month,DSL,No,Electronic check,North,No
+C00375,64,51.53,3297.92,Month-to-month,DSL,No,Card,East,Yes
+C00376,7,105.36,737.52,Two year,DSL,No,Bank transfer,East,No
+C00377,54,66.26,3578.04,One year,Fiber optic,No,Bank transfer,West,Yes
+C00378,54,90.48,4885.92,Two year,Fiber optic,No,Card,East,No
+C00379,28,77.21,2161.88,One year,Fiber optic,No,Electronic check,East,No
+C00380,19,69.69,1324.11,One year,Fiber optic,No,Card,East,No
+C00381,1,102.0,102.0,Month-to-month,Fiber optic,Yes,Card,North,No
+C00382,68,66.79,4541.72,Two year,Fiber optic,No,Card,South,No
+C00383,69,32.82,2264.58,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C00384,18,54.33,977.94,Month-to-month,Fiber optic,No,Card,West,No
+C00385,3,84.13,252.39,One year,Fiber optic,Yes,Card,West,Yes
+C00386,9,80.7,726.3,Month-to-month,No internet,No,Electronic check,East,No
+C00387,5,37.52,187.6,Month-to-month,DSL,No,Card,North,No
+C00388,60,56.06,3363.6,Month-to-month,Fiber optic,Yes,Card,East,No
+C00389,65,59.2,3848.0,Month-to-month,DSL,No,Card,South,No
+C00390,12,63.96,767.52,Two year,Fiber optic,No,Bank transfer,East,No
+C00391,54,41.73,2253.42,Month-to-month,No internet,Yes,Card,South,No
+C00392,13,58.18,756.34,Two year,DSL,No,Electronic check,East,No
+C00393,27,55.97,1511.19,Month-to-month,DSL,Yes,Card,North,No
+C00394,44,88.97,3914.68,One year,No internet,Yes,Bank transfer,North,Yes
+C00395,52,89.8,4669.6,Month-to-month,DSL,Yes,Card,North,No
+C00396,63,68.79,4333.77,Two year,DSL,No,Card,West,No
+C00397,4,63.38,253.52,Month-to-month,Fiber optic,No,Card,North,No
+C00398,15,75.08,1126.2,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00399,21,54.04,1134.84,Month-to-month,DSL,No,Electronic check,South,Yes
+C00400,23,46.77,1075.71,Month-to-month,Fiber optic,No,Card,West,No
+C00401,72,51.32,3695.04,Month-to-month,DSL,No,Card,South,Yes
+C00402,56,58.03,3249.68,One year,DSL,No,Electronic check,West,No
+C00403,24,46.4,1113.6,Two year,Fiber optic,No,Bank transfer,West,No
+C00404,70,75.57,5289.9,One year,Fiber optic,Yes,Card,East,No
+C00405,36,88.05,3169.8,Month-to-month,DSL,Yes,Card,South,No
+C00406,37,37.08,1371.96,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C00407,32,72.55,2321.6,Two year,DSL,No,Bank transfer,East,No
+C00408,11,67.16,738.76,Two year,DSL,Yes,Bank transfer,North,Yes
+C00409,68,79.51,5406.68,Month-to-month,Fiber optic,No,Card,West,Yes
+C00410,2,71.72,143.44,Two year,DSL,No,Bank transfer,South,No
+C00411,13,40.02,520.26,Month-to-month,DSL,Yes,Card,West,No
+C00412,17,44.23,751.91,One year,DSL,Yes,Bank transfer,East,No
+C00413,21,72.65,1525.65,Two year,Fiber optic,Yes,Card,West,No
+C00414,10,94.63,946.3,One year,DSL,No,Card,North,No
+C00415,2,23.29,46.58,Month-to-month,DSL,No,Electronic check,North,No
+C00416,49,79.61,3900.89,One year,Fiber optic,No,Bank transfer,North,No
+C00417,70,98.17,6871.9,Month-to-month,DSL,Yes,Bank transfer,West,Yes
+C00418,9,68.63,617.67,One year,No internet,No,Card,West,Yes
+C00419,22,84.1,1850.2,Month-to-month,Fiber optic,Yes,Card,West,No
+C00420,37,56.53,2091.61,One year,DSL,No,Electronic check,South,No
+C00421,67,69.37,4647.79,Two year,No internet,No,Electronic check,South,Yes
+C00422,50,36.34,1817.0,Month-to-month,No internet,No,Bank transfer,South,Yes
+C00423,56,20.42,1143.52,Month-to-month,Fiber optic,No,Card,West,No
+C00424,42,92.74,3895.08,One year,DSL,No,Bank transfer,South,No
+C00425,31,50.33,1560.23,Month-to-month,No internet,Yes,Card,East,No
+C00426,15,61.98,929.7,Month-to-month,DSL,No,Card,East,Yes
+C00427,63,41.5,2614.5,Month-to-month,Fiber optic,Yes,Card,South,Yes
+C00428,58,40.98,2376.84,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C00429,2,68.18,136.36,One year,DSL,No,Bank transfer,East,Yes
+C00430,52,55.95,2909.4,One year,Fiber optic,No,Bank transfer,West,No
+C00431,7,80.32,562.24,Month-to-month,Fiber optic,Yes,Electronic check,North,Yes
+C00432,54,81.96,4425.84,Month-to-month,Fiber optic,No,Card,East,No
+C00433,60,79.06,4743.6,Month-to-month,DSL,No,Card,North,Yes
+C00434,10,77.25,772.5,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00435,32,106.71,3414.72,One year,No internet,No,Card,East,No
+C00436,9,48.51,436.59,Month-to-month,DSL,Yes,Card,South,Yes
+C00437,41,70.79,2902.39,Month-to-month,No internet,No,Electronic check,South,No
+C00438,67,96.92,6493.64,Two year,No internet,Yes,Card,North,No
+C00439,6,99.82,598.92,Month-to-month,Fiber optic,Yes,Card,West,No
+C00440,29,40.72,1180.88,One year,DSL,No,Electronic check,West,No
+C00441,71,65.13,4624.23,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00442,22,101.88,2241.36,Month-to-month,No internet,Yes,Card,North,Yes
+C00443,10,83.18,831.8,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00444,36,76.3,2746.8,One year,DSL,No,Card,North,No
+C00445,37,67.21,2486.77,Two year,DSL,No,Electronic check,North,No
+C00446,48,63.56,3050.88,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C00447,23,78.34,1801.82,Month-to-month,DSL,No,Electronic check,East,No
+C00448,69,66.45,4585.05,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C00449,38,71.06,2700.28,One year,Fiber optic,Yes,Electronic check,South,No
+C00450,21,73.73,1548.33,One year,Fiber optic,Yes,Card,East,No
+C00451,70,57.08,3995.6,One year,Fiber optic,Yes,Electronic check,South,No
+C00452,67,83.71,5608.57,Two year,DSL,Yes,Card,South,No
+C00453,36,136.11,4899.96,Month-to-month,No internet,Yes,Card,East,No
+C00454,2,32.91,65.82,One year,Fiber optic,No,Bank transfer,West,No
+C00455,43,79.13,3402.59,One year,DSL,No,Card,South,No
+C00456,40,55.28,2211.2,Month-to-month,No internet,Yes,Bank transfer,North,No
+C00457,11,84.7,931.7,Two year,DSL,No,Card,West,No
+C00458,46,73.02,3358.92,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C00459,61,88.76,5414.36,One year,No internet,No,Bank transfer,South,No
+C00460,8,97.86,782.88,One year,Fiber optic,No,Bank transfer,East,No
+C00461,53,76.23,4040.19,Two year,DSL,No,Bank transfer,West,Yes
+C00462,11,96.91,1066.01,Month-to-month,DSL,Yes,Electronic check,North,Yes
+C00463,54,20.43,1103.22,Month-to-month,DSL,Yes,Card,West,No
+C00464,31,106.99,3316.69,Two year,Fiber optic,No,Electronic check,East,No
+C00465,1,80.25,80.25,One year,Fiber optic,No,Bank transfer,East,No
+C00466,70,95.71,6699.7,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00467,12,45.16,541.92,One year,Fiber optic,No,Bank transfer,South,Yes
+C00468,43,53.72,2309.96,Month-to-month,Fiber optic,Yes,Card,West,No
+C00469,14,75.21,1052.94,One year,DSL,No,Electronic check,East,No
+C00470,68,71.63,4870.84,Two year,DSL,Yes,Card,West,Yes
+C00471,54,78.23,4224.42,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00472,58,95.86,5559.88,Month-to-month,Fiber optic,No,Card,East,Yes
+C00473,32,33.17,1061.44,Two year,No internet,No,Electronic check,South,No
+C00474,34,93.42,3176.28,One year,Fiber optic,No,Bank transfer,South,No
+C00475,46,72.18,3320.28,Two year,Fiber optic,Yes,Bank transfer,South,No
+C00476,57,67.52,3848.64,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C00477,61,39.64,2418.04,Two year,Fiber optic,No,Card,West,No
+C00478,2,83.07,166.14,Month-to-month,No internet,No,Bank transfer,North,Yes
+C00479,48,18.89,906.72,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00480,8,86.26,690.08,Month-to-month,Fiber optic,No,Card,East,Yes
+C00481,21,39.17,822.57,One year,DSL,Yes,Card,North,No
+C00482,60,73.18,4390.8,Two year,Fiber optic,Yes,Bank transfer,West,No
+C00483,19,69.38,1318.22,One year,Fiber optic,No,Card,North,No
+C00484,58,97.73,5668.34,One year,No internet,Yes,Electronic check,West,No
+C00485,34,68.07,2314.38,Month-to-month,DSL,Yes,Electronic check,South,No
+C00486,17,56.73,964.41,Month-to-month,Fiber optic,No,Card,West,No
+C00487,25,60.85,1521.25,Month-to-month,Fiber optic,No,Card,South,Yes
+C00488,39,100.0,3900.0,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C00489,56,83.8,4692.8,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C00490,44,63.52,2794.88,Two year,DSL,Yes,Electronic check,East,No
+C00491,68,66.8,4542.4,One year,DSL,No,Electronic check,South,No
+C00492,63,37.52,2363.76,One year,DSL,No,Bank transfer,North,No
+C00493,55,80.55,4430.25,Month-to-month,No internet,Yes,Card,West,No
+C00494,44,33.28,1464.32,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C00495,21,88.54,1859.34,Month-to-month,No internet,Yes,Bank transfer,South,No
+C00496,30,74.83,2244.9,Month-to-month,DSL,No,Bank transfer,East,Yes
+C00497,9,124.51,1120.59,Month-to-month,Fiber optic,No,Card,North,No
+C00498,27,47.8,1290.6,Month-to-month,DSL,No,Card,North,No
+C00499,67,69.74,4672.58,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C00500,31,111.56,3458.36,One year,DSL,No,Bank transfer,West,Yes
+C00501,9,98.21,883.89,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00502,47,56.68,2663.96,Month-to-month,Fiber optic,Yes,Card,South,No
+C00503,70,76.93,5385.1,Month-to-month,No internet,Yes,Electronic check,North,Yes
+C00504,63,72.04,4538.52,Month-to-month,Fiber optic,No,Electronic check,East,No
+C00505,20,78.2,1564.0,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C00506,33,56.63,1868.79,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00507,39,70.03,2731.17,One year,Fiber optic,No,Bank transfer,North,No
+C00508,18,36.84,663.12,Month-to-month,Fiber optic,Yes,Card,East,Yes
+C00509,20,74.97,1499.4,Two year,No internet,No,Bank transfer,East,No
+C00510,18,81.9,1474.2,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00511,72,67.0,4824.0,Month-to-month,No internet,Yes,Electronic check,North,Yes
+C00512,54,36.47,1969.38,Month-to-month,Fiber optic,No,Card,North,Yes
+C00513,61,93.75,5718.75,Month-to-month,Fiber optic,Yes,Card,East,No
+C00514,59,80.02,4721.18,Month-to-month,Fiber optic,Yes,Card,North,No
+C00515,70,56.03,3922.1,Two year,Fiber optic,No,Card,East,No
+C00516,8,65.83,526.64,Month-to-month,No internet,No,Bank transfer,North,Yes
+C00517,64,38.99,2495.36,One year,Fiber optic,Yes,Card,West,No
+C00518,5,49.44,247.2,Month-to-month,DSL,Yes,Card,South,No
+C00519,35,60.17,2105.95,Month-to-month,DSL,No,Bank transfer,South,Yes
+C00520,43,99.03,4258.29,Month-to-month,DSL,Yes,Electronic check,South,No
+C00521,26,57.93,1506.18,Month-to-month,DSL,No,Bank transfer,South,No
+C00522,11,86.08,946.88,Month-to-month,No internet,No,Card,East,No
+C00523,14,60.16,842.24,Two year,DSL,No,Card,East,No
+C00524,60,77.45,4647.0,One year,DSL,No,Electronic check,East,No
+C00525,23,68.89,1584.47,Two year,DSL,No,Bank transfer,West,No
+C00526,23,91.21,2097.83,Month-to-month,DSL,Yes,Bank transfer,North,No
+C00527,67,60.23,4035.41,One year,Fiber optic,Yes,Electronic check,West,Yes
+C00528,11,37.4,411.4,One year,DSL,Yes,Bank transfer,East,Yes
+C00529,66,41.6,2745.6,One year,Fiber optic,Yes,Bank transfer,South,No
+C00530,67,60.3,4040.1,Two year,DSL,No,Electronic check,West,No
+C00531,44,44.52,1958.88,One year,No internet,No,Card,East,No
+C00532,12,81.02,972.24,Two year,No internet,No,Bank transfer,North,No
+C00533,12,61.75,741.0,One year,DSL,No,Bank transfer,North,No
+C00534,21,124.24,2609.04,Month-to-month,DSL,No,Card,East,Yes
+C00535,42,33.77,1418.34,One year,DSL,No,Card,East,No
+C00536,12,76.48,917.76,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00537,33,47.19,1557.27,Two year,Fiber optic,No,Card,East,No
+C00538,9,61.15,550.35,One year,Fiber optic,No,Bank transfer,East,Yes
+C00539,39,75.11,2929.29,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C00540,2,20.84,41.68,Month-to-month,No internet,No,Card,East,No
+C00541,52,77.21,4014.92,Month-to-month,No internet,Yes,Card,West,Yes
+C00542,4,113.86,455.44,Month-to-month,DSL,No,Bank transfer,North,Yes
+C00543,15,62.02,930.3,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00544,13,77.72,1010.36,One year,DSL,Yes,Bank transfer,South,No
+C00545,60,94.55,5673.0,One year,Fiber optic,Yes,Bank transfer,East,No
+C00546,4,68.39,273.56,Two year,DSL,Yes,Bank transfer,West,No
+C00547,31,59.22,1835.82,Month-to-month,No internet,No,Electronic check,West,No
+C00548,43,21.93,942.99,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00549,38,86.1,3271.8,Month-to-month,Fiber optic,No,Card,North,No
+C00550,50,69.51,3475.5,Two year,Fiber optic,No,Bank transfer,East,No
+C00551,58,49.72,2883.76,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C00552,29,74.79,2168.91,Month-to-month,Fiber optic,No,Card,East,No
+C00553,60,59.16,3549.6,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00554,23,60.37,1388.51,One year,Fiber optic,Yes,Card,North,No
+C00555,71,85.34,6059.14,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C00556,37,42.56,1574.72,One year,Fiber optic,Yes,Card,East,No
+C00557,53,95.04,5037.12,One year,DSL,Yes,Bank transfer,West,No
+C00558,64,41.25,2640.0,One year,Fiber optic,No,Electronic check,East,No
+C00559,58,57.42,3330.36,Month-to-month,No internet,Yes,Bank transfer,South,No
+C00560,62,114.3,7086.6,Month-to-month,Fiber optic,No,Card,North,No
+C00561,39,96.8,3775.2,Month-to-month,Fiber optic,No,Card,West,No
+C00562,4,74.15,296.6,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C00563,36,51.31,1847.16,One year,DSL,No,Electronic check,North,No
+C00564,14,60.36,845.04,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C00565,65,73.61,4784.65,Month-to-month,DSL,No,Card,South,No
+C00566,18,72.83,1310.94,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C00567,17,70.0,1190.0,One year,No internet,No,Bank transfer,West,No
+C00568,18,71.32,1283.76,Month-to-month,Fiber optic,No,Card,North,No
+C00569,47,67.28,3162.16,One year,Fiber optic,No,Bank transfer,West,No
+C00570,42,40.28,1691.76,Month-to-month,No internet,No,Card,North,No
+C00571,69,60.64,4184.16,Two year,Fiber optic,No,Electronic check,West,No
+C00572,30,92.12,2763.6,One year,Fiber optic,No,Electronic check,East,No
+C00573,21,41.9,879.9,Month-to-month,DSL,Yes,Card,North,No
+C00574,4,67.83,271.32,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C00575,1,53.97,53.97,Month-to-month,Fiber optic,No,Card,South,No
+C00576,27,74.45,2010.15,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C00577,67,63.45,4251.15,Month-to-month,Fiber optic,No,Card,North,Yes
+C00578,38,104.5,3971.0,Two year,No internet,No,Electronic check,East,No
+C00579,65,83.14,5404.1,One year,DSL,No,Card,West,No
+C00580,8,43.14,345.12,Month-to-month,DSL,No,Electronic check,East,Yes
+C00581,7,86.77,607.39,One year,Fiber optic,Yes,Card,West,Yes
+C00582,61,54.96,3352.56,Month-to-month,DSL,Yes,Card,South,No
+C00583,8,59.31,474.48,Two year,DSL,Yes,Electronic check,East,Yes
+C00584,4,78.9,315.6,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00585,30,61.18,1835.4,One year,No internet,No,Card,South,No
+C00586,67,91.64,6139.88,One year,DSL,No,Card,East,No
+C00587,50,54.96,2748.0,Month-to-month,DSL,No,Electronic check,North,No
+C00588,8,58.38,467.04,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C00589,61,57.56,3511.16,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00590,61,59.56,3633.16,Two year,DSL,No,Card,West,No
+C00591,58,96.18,5578.44,Month-to-month,DSL,Yes,Card,South,No
+C00592,65,85.83,5578.95,One year,Fiber optic,Yes,Card,East,No
+C00593,18,109.62,1973.16,One year,Fiber optic,Yes,Electronic check,East,No
+C00594,71,121.89,8654.19,Two year,DSL,Yes,Card,West,No
+C00595,24,49.32,1183.68,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C00596,58,73.55,4265.9,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00597,42,46.12,1937.04,One year,DSL,Yes,Card,West,No
+C00598,57,54.89,3128.73,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C00599,46,58.14,2674.44,Two year,Fiber optic,Yes,Electronic check,South,No
+C00600,47,48.74,2290.78,Month-to-month,Fiber optic,No,Card,South,Yes
+C00601,45,48.86,2198.7,Month-to-month,No internet,No,Card,South,No
+C00602,57,68.83,3923.31,One year,Fiber optic,No,Card,West,No
+C00603,54,45.23,2442.42,Month-to-month,DSL,Yes,Card,West,No
+C00604,10,90.53,905.3,Month-to-month,No internet,No,Card,West,No
+C00605,60,51.81,3108.6,Month-to-month,DSL,No,Electronic check,East,No
+C00606,39,133.81,5218.59,Month-to-month,DSL,No,Card,North,Yes
+C00607,24,62.07,1489.68,Two year,DSL,No,Card,North,No
+C00608,38,73.58,2796.04,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C00609,70,43.5,3045.0,Month-to-month,DSL,No,Card,East,Yes
+C00610,62,109.53,6790.86,Month-to-month,No internet,No,Card,South,Yes
+C00611,61,96.63,5894.43,Two year,DSL,Yes,Card,East,No
+C00612,34,78.53,2670.02,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00613,57,42.37,2415.09,Two year,Fiber optic,No,Electronic check,South,No
+C00614,28,76.63,2145.64,Two year,No internet,No,Electronic check,West,No
+C00615,50,47.33,2366.5,Month-to-month,Fiber optic,No,Electronic check,East,No
+C00616,47,104.17,4895.99,One year,DSL,No,Card,West,No
+C00617,18,89.8,1616.4,One year,Fiber optic,Yes,Bank transfer,North,No
+C00618,20,74.1,1482.0,Month-to-month,DSL,No,Bank transfer,South,No
+C00619,5,18.4,92.0,Month-to-month,DSL,Yes,Card,West,No
+C00620,11,50.36,553.96,One year,Fiber optic,No,Electronic check,West,No
+C00621,32,87.13,2788.16,One year,Fiber optic,No,Bank transfer,East,No
+C00622,35,98.68,3453.8,One year,DSL,Yes,Electronic check,North,No
+C00623,12,96.4,1156.8,Two year,Fiber optic,Yes,Card,North,No
+C00624,31,36.98,1146.38,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C00625,44,78.63,3459.72,One year,DSL,No,Card,West,Yes
+C00626,17,94.34,1603.78,Two year,Fiber optic,No,Card,South,Yes
+C00627,25,35.52,888.0,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00628,27,71.83,1939.41,Month-to-month,Fiber optic,Yes,Card,East,Yes
+C00629,37,78.02,2886.74,Month-to-month,Fiber optic,No,Card,North,Yes
+C00630,27,65.38,1765.26,Two year,No internet,No,Electronic check,East,No
+C00631,54,31.25,1687.5,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C00632,24,64.83,1555.92,One year,Fiber optic,Yes,Bank transfer,North,No
+C00633,32,64.8,2073.6,Month-to-month,DSL,No,Card,East,No
+C00634,28,68.74,1924.72,Month-to-month,No internet,Yes,Electronic check,North,No
+C00635,14,59.6,834.4,One year,DSL,Yes,Electronic check,West,No
+C00636,50,62.25,3112.5,Month-to-month,DSL,Yes,Electronic check,West,No
+C00637,17,71.13,1209.21,Two year,Fiber optic,Yes,Bank transfer,West,No
+C00638,22,81.73,1798.06,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C00639,58,65.3,3787.4,Two year,No internet,Yes,Card,West,No
+C00640,69,62.99,4346.31,Month-to-month,No internet,No,Card,South,No
+C00641,49,74.03,3627.47,Two year,DSL,No,Card,East,No
+C00642,66,29.74,1962.84,One year,Fiber optic,No,Bank transfer,North,No
+C00643,62,82.49,5114.38,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00644,35,71.99,2519.65,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C00645,56,72.87,4080.72,Month-to-month,No internet,Yes,Card,East,Yes
+C00646,24,93.14,2235.36,One year,DSL,Yes,Card,South,No
+C00647,34,29.04,987.36,One year,Fiber optic,Yes,Card,West,No
+C00648,39,28.58,1114.62,Month-to-month,Fiber optic,No,Card,East,No
+C00649,70,78.02,5461.4,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C00650,62,71.84,4454.08,One year,Fiber optic,No,Electronic check,South,No
+C00651,36,75.74,2726.64,Month-to-month,DSL,No,Card,North,No
+C00652,47,61.83,2906.01,One year,DSL,No,Electronic check,South,No
+C00653,15,86.62,1299.3,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C00654,58,92.52,5366.16,One year,DSL,No,Bank transfer,West,No
+C00655,40,82.65,3306.0,Two year,No internet,No,Electronic check,West,No
+C00656,39,66.26,2584.14,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00657,56,25.63,1435.28,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00658,46,88.92,4090.32,Month-to-month,DSL,No,Bank transfer,West,No
+C00659,6,98.88,593.28,One year,Fiber optic,Yes,Card,South,No
+C00660,21,86.18,1809.78,Month-to-month,DSL,No,Electronic check,North,Yes
+C00661,13,52.65,684.45,Two year,DSL,No,Electronic check,South,No
+C00662,53,86.82,4601.46,One year,Fiber optic,No,Electronic check,West,No
+C00663,3,90.93,272.79,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C00664,15,106.29,1594.35,One year,No internet,Yes,Card,North,No
+C00665,44,52.73,2320.12,Month-to-month,Fiber optic,No,Card,West,No
+C00666,51,67.02,3418.02,One year,DSL,No,Bank transfer,East,No
+C00667,37,88.44,3272.28,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00668,62,73.26,4542.12,One year,DSL,No,Card,East,No
+C00669,67,47.42,3177.14,Two year,DSL,Yes,Electronic check,East,No
+C00670,10,81.12,811.2,One year,DSL,No,Bank transfer,East,No
+C00671,69,84.73,5846.37,Two year,DSL,No,Card,East,No
+C00672,45,73.94,3327.3,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00673,46,76.83,3534.18,Two year,Fiber optic,No,Electronic check,East,No
+C00674,7,66.31,464.17,One year,Fiber optic,No,Bank transfer,North,Yes
+C00675,45,104.52,4703.4,One year,Fiber optic,No,Electronic check,North,No
+C00676,53,52.18,2765.54,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C00677,42,59.08,2481.36,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C00678,7,72.24,505.68,One year,Fiber optic,No,Bank transfer,West,No
+C00679,38,91.34,3470.92,Month-to-month,Fiber optic,Yes,Card,North,Yes
+C00680,68,39.06,2656.08,One year,Fiber optic,No,Electronic check,West,No
+C00681,53,43.17,2288.01,Two year,DSL,Yes,Electronic check,North,No
+C00682,10,27.17,271.7,Two year,DSL,No,Bank transfer,South,No
+C00683,70,72.72,5090.4,Month-to-month,DSL,Yes,Card,South,No
+C00684,70,47.4,3318.0,Two year,DSL,No,Bank transfer,East,Yes
+C00685,13,63.54,826.02,Month-to-month,No internet,No,Electronic check,North,Yes
+C00686,58,86.55,5019.9,Month-to-month,DSL,No,Card,West,No
+C00687,30,57.89,1736.7,Two year,Fiber optic,Yes,Bank transfer,North,No
+C00688,43,77.09,3314.87,Month-to-month,No internet,No,Bank transfer,West,Yes
+C00689,33,65.41,2158.53,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00690,57,86.79,4947.03,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00691,72,82.45,5936.4,Month-to-month,DSL,Yes,Electronic check,West,No
+C00692,58,56.78,3293.24,One year,Fiber optic,Yes,Card,West,No
+C00693,68,68.29,4643.72,Month-to-month,DSL,No,Bank transfer,South,No
+C00694,69,94.96,6552.24,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C00695,7,80.65,564.55,One year,Fiber optic,Yes,Electronic check,East,No
+C00696,19,41.27,784.13,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00697,52,86.42,4493.84,One year,Fiber optic,Yes,Electronic check,West,No
+C00698,43,48.14,2070.02,Two year,Fiber optic,No,Card,South,No
+C00699,4,103.08,412.32,One year,DSL,Yes,Bank transfer,South,No
+C00700,7,94.53,661.71,Two year,DSL,No,Electronic check,North,No
+C00701,38,78.38,2978.44,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C00702,45,75.46,3395.7,Two year,DSL,Yes,Bank transfer,West,No
+C00703,13,67.4,876.2,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C00704,13,86.93,1130.09,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C00705,10,63.84,638.4,One year,DSL,No,Electronic check,South,No
+C00706,41,77.18,3164.38,Month-to-month,No internet,No,Bank transfer,North,Yes
+C00707,1,91.18,91.18,Two year,Fiber optic,No,Card,North,No
+C00708,42,59.64,2504.88,One year,Fiber optic,No,Card,East,No
+C00709,35,58.44,2045.4,Two year,DSL,No,Electronic check,East,No
+C00710,34,45.72,1554.48,Month-to-month,No internet,Yes,Bank transfer,South,No
+C00711,49,48.58,2380.42,Month-to-month,Fiber optic,Yes,Card,North,No
+C00712,38,31.78,1207.64,One year,Fiber optic,No,Card,North,No
+C00713,53,88.06,4667.18,Month-to-month,Fiber optic,Yes,Card,East,No
+C00714,56,111.8,6260.8,Month-to-month,DSL,No,Card,East,No
+C00715,67,103.36,6925.12,One year,No internet,No,Electronic check,South,No
+C00716,58,36.23,2101.34,Two year,DSL,No,Bank transfer,East,No
+C00717,38,87.95,3342.1,One year,Fiber optic,No,Bank transfer,West,No
+C00718,36,103.29,3718.44,Month-to-month,DSL,No,Card,East,No
+C00719,17,61.95,1053.15,Month-to-month,DSL,No,Electronic check,South,No
+C00720,44,74.23,3266.12,One year,Fiber optic,Yes,Electronic check,North,No
+C00721,11,27.83,306.13,Month-to-month,DSL,Yes,Electronic check,West,No
+C00722,68,77.87,5295.16,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C00723,61,48.6,2964.6,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C00724,9,76.39,687.51,Month-to-month,DSL,No,Card,North,No
+C00725,57,37.65,2146.05,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C00726,9,83.94,755.46,Month-to-month,No internet,Yes,Electronic check,West,No
+C00727,52,94.54,4916.08,One year,DSL,No,Card,South,No
+C00728,7,54.77,383.39,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C00729,36,46.99,1691.64,One year,Fiber optic,No,Card,East,No
+C00730,48,24.57,1179.36,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00731,53,66.14,3505.42,Two year,Fiber optic,No,Card,East,No
+C00732,31,59.2,1835.2,Month-to-month,DSL,Yes,Electronic check,North,No
+C00733,67,37.88,2537.96,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00734,56,81.97,4590.32,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C00735,15,62.1,931.5,Month-to-month,DSL,No,Card,South,No
+C00736,49,48.33,2368.17,Month-to-month,Fiber optic,No,Card,South,No
+C00737,53,59.8,3169.4,Two year,DSL,No,Electronic check,East,No
+C00738,25,95.57,2389.25,Two year,DSL,No,Card,West,No
+C00739,54,85.26,4604.04,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00740,65,69.14,4494.1,Month-to-month,DSL,No,Electronic check,West,Yes
+C00741,59,85.62,5051.58,One year,DSL,No,Bank transfer,South,Yes
+C00742,55,46.46,2555.3,One year,DSL,No,Card,East,No
+C00743,46,72.71,3344.66,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00744,20,75.24,1504.8,One year,Fiber optic,Yes,Electronic check,South,No
+C00745,58,61.66,3576.28,Month-to-month,DSL,No,Card,West,No
+C00746,27,81.58,2202.66,One year,DSL,Yes,Bank transfer,North,No
+C00747,39,54.83,2138.37,Month-to-month,DSL,No,Bank transfer,South,No
+C00748,23,83.22,1914.06,Month-to-month,DSL,Yes,Bank transfer,East,No
+C00749,23,84.14,1935.22,Month-to-month,DSL,No,Electronic check,East,No
+C00750,12,18.0,216.0,One year,Fiber optic,Yes,Electronic check,South,No
+C00751,70,98.19,6873.3,Month-to-month,DSL,Yes,Card,South,No
+C00752,11,18.0,198.0,One year,Fiber optic,No,Electronic check,West,Yes
+C00753,7,58.45,409.15,One year,Fiber optic,Yes,Electronic check,North,No
+C00754,68,94.56,6430.08,One year,DSL,No,Card,South,No
+C00755,40,65.02,2600.8,Month-to-month,DSL,No,Card,South,Yes
+C00756,32,39.74,1271.68,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C00757,54,47.94,2588.76,Month-to-month,No internet,Yes,Electronic check,West,Yes
+C00758,28,94.59,2648.52,One year,DSL,No,Electronic check,West,Yes
+C00759,10,29.73,297.3,Two year,DSL,No,Bank transfer,North,No
+C00760,53,96.84,5132.52,Month-to-month,No internet,No,Card,North,No
+C00761,13,70.79,920.27,Two year,Fiber optic,Yes,Card,South,No
+C00762,40,45.77,1830.8,Month-to-month,DSL,No,Electronic check,South,Yes
+C00763,69,59.17,4082.73,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C00764,68,49.62,3374.16,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00765,26,91.06,2367.56,One year,Fiber optic,Yes,Electronic check,West,No
+C00766,57,88.11,5022.27,Month-to-month,Fiber optic,Yes,Card,South,No
+C00767,45,34.18,1538.1,Month-to-month,DSL,Yes,Card,West,No
+C00768,35,63.12,2209.2,One year,Fiber optic,No,Electronic check,East,No
+C00769,11,53.01,583.11,Month-to-month,DSL,No,Card,East,Yes
+C00770,28,100.46,2812.88,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C00771,47,42.3,1988.1,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00772,72,107.29,7724.88,Month-to-month,No internet,Yes,Card,North,Yes
+C00773,1,71.27,71.27,Month-to-month,DSL,No,Bank transfer,South,No
+C00774,52,46.44,2414.88,Month-to-month,No internet,Yes,Electronic check,West,No
+C00775,61,57.1,3483.1,One year,DSL,Yes,Bank transfer,East,No
+C00776,69,54.36,3750.84,Month-to-month,Fiber optic,No,Card,South,No
+C00777,31,43.96,1362.76,One year,DSL,Yes,Card,North,No
+C00778,9,74.09,666.81,Month-to-month,DSL,No,Card,East,Yes
+C00779,20,44.99,899.8,Month-to-month,Fiber optic,No,Card,South,Yes
+C00780,62,24.03,1489.86,Month-to-month,No internet,No,Card,South,No
+C00781,64,63.65,4073.6,Month-to-month,DSL,No,Card,West,No
+C00782,46,32.34,1487.64,Month-to-month,DSL,No,Electronic check,East,No
+C00783,9,55.45,499.05,Month-to-month,DSL,Yes,Bank transfer,North,No
+C00784,9,52.0,468.0,Two year,DSL,No,Card,North,No
+C00785,35,52.83,1849.05,Two year,Fiber optic,No,Card,South,No
+C00786,43,116.02,4988.86,Month-to-month,No internet,No,Card,North,Yes
+C00787,3,73.24,219.72,One year,Fiber optic,Yes,Card,South,No
+C00788,50,77.4,3870.0,One year,Fiber optic,Yes,Electronic check,South,No
+C00789,40,32.92,1316.8,Two year,Fiber optic,Yes,Card,West,No
+C00790,1,57.61,57.61,Month-to-month,DSL,No,Bank transfer,South,No
+C00791,7,76.74,537.18,Month-to-month,No internet,No,Bank transfer,South,No
+C00792,33,49.46,1632.18,Month-to-month,No internet,No,Card,East,No
+C00793,53,91.98,4874.94,Month-to-month,DSL,Yes,Card,East,No
+C00794,60,45.54,2732.4,Month-to-month,No internet,No,Card,North,Yes
+C00795,32,65.7,2102.4,Two year,DSL,Yes,Card,North,No
+C00796,22,59.11,1300.42,Two year,Fiber optic,Yes,Electronic check,North,No
+C00797,70,75.62,5293.4,Month-to-month,DSL,Yes,Electronic check,West,No
+C00798,34,57.91,1968.94,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C00799,23,66.04,1518.92,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00800,32,66.81,2137.92,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C00801,1,55.84,55.84,One year,Fiber optic,No,Electronic check,West,No
+C00802,22,82.67,1818.74,Month-to-month,No internet,No,Card,North,No
+C00803,38,77.24,2935.12,Two year,No internet,Yes,Electronic check,South,No
+C00804,67,70.05,4693.35,Two year,Fiber optic,Yes,Bank transfer,North,No
+C00805,54,62.53,3376.62,One year,DSL,No,Bank transfer,West,No
+C00806,57,89.52,5102.64,One year,Fiber optic,No,Electronic check,East,No
+C00807,40,66.81,2672.4,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C00808,8,65.25,522.0,Month-to-month,Fiber optic,Yes,Card,East,No
+C00809,29,74.3,2154.7,Month-to-month,Fiber optic,No,Card,West,No
+C00810,72,109.32,7871.04,One year,Fiber optic,No,Card,East,No
+C00811,4,42.51,170.04,Month-to-month,Fiber optic,No,Card,West,Yes
+C00812,64,88.94,5692.16,Two year,Fiber optic,No,Bank transfer,South,No
+C00813,50,30.35,1517.5,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00814,21,76.78,1612.38,Month-to-month,No internet,Yes,Bank transfer,West,No
+C00815,57,106.65,6079.05,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C00816,61,82.75,5047.75,Two year,Fiber optic,No,Card,East,No
+C00817,4,75.75,303.0,Month-to-month,DSL,Yes,Bank transfer,West,No
+C00818,8,59.67,477.36,Month-to-month,Fiber optic,No,Electronic check,East,No
+C00819,48,72.68,3488.64,Month-to-month,DSL,No,Card,North,No
+C00820,72,66.45,4784.4,One year,Fiber optic,No,Bank transfer,North,No
+C00821,2,54.71,109.42,Two year,DSL,No,Electronic check,West,No
+C00822,48,65.62,3149.76,Month-to-month,DSL,No,Bank transfer,North,No
+C00823,10,76.36,763.6,Two year,DSL,Yes,Bank transfer,East,No
+C00824,47,55.12,2590.64,Month-to-month,DSL,No,Card,South,No
+C00825,45,54.26,2441.7,One year,Fiber optic,No,Electronic check,East,No
+C00826,7,42.07,294.49,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00827,50,80.6,4030.0,Month-to-month,Fiber optic,No,Card,South,Yes
+C00828,65,84.0,5460.0,One year,DSL,Yes,Bank transfer,East,No
+C00829,63,77.1,4857.3,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00830,3,93.23,279.69,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C00831,18,73.93,1330.74,Two year,DSL,Yes,Card,West,No
+C00832,18,80.62,1451.16,Two year,Fiber optic,No,Bank transfer,North,No
+C00833,33,78.68,2596.44,Month-to-month,Fiber optic,No,Electronic check,East,No
+C00834,11,69.99,769.89,One year,DSL,No,Electronic check,North,No
+C00835,62,60.32,3739.84,One year,Fiber optic,No,Bank transfer,East,No
+C00836,56,120.71,6759.76,Month-to-month,DSL,Yes,Card,North,No
+C00837,59,62.06,3661.54,Two year,No internet,No,Electronic check,East,No
+C00838,15,57.35,860.25,Month-to-month,No internet,Yes,Bank transfer,South,No
+C00839,2,81.55,163.1,One year,Fiber optic,No,Bank transfer,East,Yes
+C00840,66,77.54,5117.64,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C00841,21,41.09,862.89,Month-to-month,DSL,No,Bank transfer,East,No
+C00842,48,96.7,4641.6,Month-to-month,DSL,Yes,Bank transfer,East,No
+C00843,66,69.93,4615.38,Month-to-month,DSL,No,Card,North,Yes
+C00844,3,47.56,142.68,Two year,Fiber optic,No,Electronic check,South,No
+C00845,1,98.15,98.15,Two year,Fiber optic,No,Bank transfer,East,Yes
+C00846,1,85.76,85.76,Month-to-month,Fiber optic,Yes,Electronic check,East,Yes
+C00847,12,44.18,530.16,Month-to-month,Fiber optic,Yes,Card,East,No
+C00848,4,111.1,444.4,Month-to-month,Fiber optic,No,Electronic check,West,No
+C00849,60,86.49,5189.4,Month-to-month,No internet,Yes,Bank transfer,South,No
+C00850,44,71.78,3158.32,Month-to-month,Fiber optic,No,Card,West,No
+C00851,71,106.98,7595.58,Two year,DSL,No,Card,West,No
+C00852,58,75.5,4379.0,One year,No internet,Yes,Card,East,No
+C00853,70,71.38,4996.6,Month-to-month,Fiber optic,No,Card,North,No
+C00854,18,57.47,1034.46,Month-to-month,DSL,Yes,Bank transfer,South,No
+C00855,21,84.8,1780.8,One year,DSL,Yes,Electronic check,North,No
+C00856,62,82.49,5114.38,Month-to-month,Fiber optic,No,Electronic check,East,No
+C00857,18,72.32,1301.76,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C00858,5,54.62,273.1,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00859,49,74.86,3668.14,Month-to-month,DSL,No,Bank transfer,East,No
+C00860,58,70.46,4086.68,Month-to-month,DSL,No,Card,South,Yes
+C00861,70,42.66,2986.2,One year,No internet,Yes,Card,North,No
+C00862,67,39.62,2654.54,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00863,9,84.43,759.87,One year,DSL,Yes,Electronic check,East,No
+C00864,56,18.0,1008.0,Month-to-month,DSL,No,Card,West,Yes
+C00865,61,76.52,4667.72,Two year,DSL,Yes,Card,South,No
+C00866,51,61.48,3135.48,Month-to-month,DSL,No,Card,North,No
+C00867,60,100.78,6046.8,Month-to-month,DSL,Yes,Card,South,No
+C00868,61,61.14,3729.54,Month-to-month,No internet,No,Card,West,No
+C00869,33,86.51,2854.83,Month-to-month,Fiber optic,No,Card,East,No
+C00870,3,63.27,189.81,Month-to-month,DSL,Yes,Card,North,No
+C00871,33,74.5,2458.5,One year,Fiber optic,No,Bank transfer,North,No
+C00872,15,88.21,1323.15,Month-to-month,DSL,Yes,Electronic check,North,No
+C00873,9,61.82,556.38,Month-to-month,DSL,No,Card,West,Yes
+C00874,9,93.92,845.28,Month-to-month,DSL,Yes,Card,West,No
+C00875,51,50.14,2557.14,One year,Fiber optic,Yes,Electronic check,South,No
+C00876,37,78.48,2903.76,Two year,DSL,No,Card,East,No
+C00877,39,92.3,3599.7,One year,Fiber optic,No,Electronic check,North,Yes
+C00878,54,86.52,4672.08,One year,Fiber optic,No,Bank transfer,East,Yes
+C00879,40,114.16,4566.4,One year,Fiber optic,No,Electronic check,South,No
+C00880,46,55.2,2539.2,One year,No internet,Yes,Card,West,No
+C00881,7,41.66,291.62,Month-to-month,Fiber optic,Yes,Card,South,No
+C00882,62,50.12,3107.44,One year,No internet,No,Bank transfer,West,No
+C00883,33,86.53,2855.49,One year,Fiber optic,No,Card,East,No
+C00884,12,82.95,995.4,Month-to-month,DSL,Yes,Card,South,No
+C00885,59,74.25,4380.75,One year,DSL,Yes,Electronic check,West,No
+C00886,53,47.29,2506.37,Month-to-month,DSL,No,Card,West,Yes
+C00887,4,88.87,355.48,Month-to-month,DSL,No,Bank transfer,South,No
+C00888,14,45.06,630.84,Month-to-month,DSL,No,Electronic check,South,No
+C00889,2,97.5,195.0,One year,No internet,No,Card,East,No
+C00890,20,134.86,2697.2,Two year,DSL,No,Card,North,No
+C00891,8,80.06,640.48,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C00892,52,84.83,4411.16,Month-to-month,Fiber optic,Yes,Card,West,No
+C00893,38,61.16,2324.08,Month-to-month,DSL,Yes,Electronic check,West,No
+C00894,71,32.18,2284.78,Month-to-month,DSL,Yes,Card,South,No
+C00895,54,58.74,3171.96,Two year,DSL,No,Card,South,No
+C00896,45,47.96,2158.2,Month-to-month,DSL,Yes,Card,West,No
+C00897,37,40.17,1486.29,Month-to-month,Fiber optic,No,Card,North,No
+C00898,4,109.89,439.56,Month-to-month,DSL,No,Card,North,No
+C00899,6,78.0,468.0,Two year,DSL,No,Bank transfer,North,No
+C00900,45,80.35,3615.75,Month-to-month,DSL,No,Bank transfer,North,Yes
+C00901,1,65.2,65.2,One year,DSL,No,Bank transfer,West,No
+C00902,4,68.2,272.8,Month-to-month,No internet,Yes,Card,North,No
+C00903,16,93.22,1491.52,Month-to-month,DSL,No,Card,South,No
+C00904,64,71.29,4562.56,One year,No internet,No,Card,East,Yes
+C00905,34,83.68,2845.12,Month-to-month,Fiber optic,Yes,Card,East,No
+C00906,52,67.69,3519.88,One year,DSL,No,Electronic check,West,No
+C00907,30,64.47,1934.1,Month-to-month,DSL,No,Card,West,No
+C00908,13,41.05,533.65,One year,Fiber optic,Yes,Card,South,No
+C00909,27,28.49,769.23,One year,Fiber optic,No,Bank transfer,North,No
+C00910,7,66.25,463.75,One year,DSL,No,Card,North,No
+C00911,56,73.24,4101.44,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00912,14,43.71,611.94,One year,No internet,Yes,Bank transfer,South,No
+C00913,28,71.24,1994.72,Two year,Fiber optic,Yes,Electronic check,West,No
+C00914,71,73.18,5195.78,Month-to-month,Fiber optic,No,Card,South,No
+C00915,43,24.57,1056.51,Month-to-month,DSL,No,Card,West,Yes
+C00916,34,51.87,1763.58,One year,Fiber optic,No,Electronic check,East,No
+C00917,40,80.96,3238.4,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00918,57,80.52,4589.64,One year,DSL,Yes,Card,East,Yes
+C00919,19,46.62,885.78,One year,DSL,No,Bank transfer,South,No
+C00920,46,75.49,3472.54,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C00921,63,94.49,5952.87,One year,DSL,No,Electronic check,North,Yes
+C00922,42,89.1,3742.2,One year,DSL,No,Electronic check,South,No
+C00923,33,69.9,2306.7,Month-to-month,DSL,No,Bank transfer,West,No
+C00924,11,61.7,678.7,Two year,Fiber optic,Yes,Card,East,No
+C00925,18,58.15,1046.7,Month-to-month,Fiber optic,No,Electronic check,East,No
+C00926,69,82.29,5678.01,Month-to-month,No internet,No,Card,South,No
+C00927,39,76.29,2975.31,Two year,DSL,No,Electronic check,South,No
+C00928,22,85.85,1888.7,Month-to-month,Fiber optic,Yes,Bank transfer,South,Yes
+C00929,31,74.9,2321.9,Two year,DSL,No,Bank transfer,North,Yes
+C00930,42,90.01,3780.42,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C00931,39,74.08,2889.12,Month-to-month,DSL,Yes,Bank transfer,South,No
+C00932,51,89.26,4552.26,Month-to-month,DSL,Yes,Bank transfer,South,No
+C00933,19,91.16,1732.04,One year,No internet,No,Card,East,Yes
+C00934,47,54.3,2552.1,One year,No internet,No,Bank transfer,North,No
+C00935,32,32.22,1031.04,Two year,Fiber optic,No,Card,West,No
+C00936,68,105.96,7205.28,Two year,DSL,No,Card,North,No
+C00937,12,77.65,931.8,One year,Fiber optic,No,Card,East,No
+C00938,11,34.28,377.08,One year,DSL,No,Bank transfer,West,Yes
+C00939,34,56.3,1914.2,Month-to-month,DSL,No,Electronic check,North,No
+C00940,37,88.98,3292.26,Two year,Fiber optic,No,Card,North,No
+C00941,50,65.85,3292.5,One year,Fiber optic,Yes,Card,South,No
+C00942,30,60.73,1821.9,Two year,Fiber optic,Yes,Bank transfer,West,No
+C00943,66,102.82,6786.12,Month-to-month,Fiber optic,No,Card,East,No
+C00944,35,48.96,1713.6,Month-to-month,Fiber optic,No,Card,South,No
+C00945,10,54.44,544.4,One year,No internet,No,Bank transfer,West,No
+C00946,9,76.65,689.85,Month-to-month,DSL,Yes,Bank transfer,South,Yes
+C00947,71,80.59,5721.89,Month-to-month,DSL,No,Card,West,No
+C00948,10,82.92,829.2,Two year,DSL,No,Card,West,No
+C00949,69,92.05,6351.45,Month-to-month,DSL,No,Card,North,No
+C00950,21,76.37,1603.77,Month-to-month,Fiber optic,No,Electronic check,South,No
+C00951,7,82.77,579.39,Month-to-month,No internet,No,Bank transfer,North,Yes
+C00952,22,66.3,1458.6,Month-to-month,DSL,No,Electronic check,North,No
+C00953,45,73.38,3302.1,One year,DSL,No,Card,North,No
+C00954,31,74.37,2305.47,Two year,No internet,No,Electronic check,North,No
+C00955,57,76.73,4373.61,Two year,DSL,No,Card,North,No
+C00956,44,89.0,3916.0,One year,DSL,No,Electronic check,East,No
+C00957,29,84.21,2442.09,One year,No internet,No,Electronic check,South,No
+C00958,46,72.97,3356.62,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C00959,70,54.2,3794.0,Two year,DSL,No,Electronic check,West,No
+C00960,30,73.49,2204.7,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C00961,12,71.38,856.56,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C00962,30,76.25,2287.5,Two year,DSL,No,Card,South,No
+C00963,61,120.54,7352.94,Two year,Fiber optic,Yes,Card,East,No
+C00964,16,60.48,967.68,Month-to-month,No internet,Yes,Electronic check,South,No
+C00965,69,81.29,5609.01,One year,Fiber optic,Yes,Electronic check,South,No
+C00966,43,95.51,4106.93,Month-to-month,DSL,No,Bank transfer,South,No
+C00967,44,74.16,3263.04,Month-to-month,Fiber optic,No,Card,North,No
+C00968,23,123.43,2838.89,Month-to-month,No internet,No,Bank transfer,North,No
+C00969,67,63.68,4266.56,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00970,3,79.13,237.39,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C00971,22,54.43,1197.46,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C00972,31,64.27,1992.37,Month-to-month,DSL,No,Electronic check,North,No
+C00973,35,77.48,2711.8,Month-to-month,No internet,Yes,Bank transfer,East,No
+C00974,35,90.62,3171.7,Two year,No internet,Yes,Electronic check,West,No
+C00975,11,79.02,869.22,One year,Fiber optic,No,Card,East,No
+C00976,17,99.7,1694.9,Two year,DSL,Yes,Electronic check,North,No
+C00977,7,69.91,489.37,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00978,42,64.69,2716.98,One year,DSL,No,Bank transfer,East,No
+C00979,26,131.49,3418.74,Two year,DSL,Yes,Bank transfer,West,No
+C00980,41,80.67,3307.47,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C00981,43,56.17,2415.31,Month-to-month,DSL,No,Bank transfer,West,Yes
+C00982,51,56.73,2893.23,Month-to-month,No internet,No,Electronic check,West,Yes
+C00983,40,51.26,2050.4,Month-to-month,Fiber optic,No,Card,North,Yes
+C00984,47,92.6,4352.2,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C00985,43,63.98,2751.14,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00986,47,74.8,3515.6,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C00987,45,70.6,3177.0,One year,Fiber optic,No,Bank transfer,North,No
+C00988,23,88.09,2026.07,Month-to-month,DSL,No,Bank transfer,West,No
+C00989,18,53.37,960.66,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C00990,57,48.34,2755.38,One year,DSL,No,Bank transfer,East,No
+C00991,25,76.93,1923.25,Month-to-month,No internet,No,Electronic check,West,No
+C00992,40,85.22,3408.8,Month-to-month,No internet,Yes,Electronic check,North,Yes
+C00993,15,79.32,1189.8,Month-to-month,DSL,No,Electronic check,South,No
+C00994,32,54.19,1734.08,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C00995,39,86.9,3389.1,Month-to-month,Fiber optic,No,Electronic check,North,No
+C00996,46,55.64,2559.44,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C00997,38,60.53,2300.14,Month-to-month,No internet,No,Card,South,No
+C00998,26,51.23,1331.98,Two year,No internet,Yes,Electronic check,North,No
+C00999,70,100.63,7044.1,Two year,Fiber optic,No,Electronic check,South,No
+C01000,37,85.94,3179.78,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01001,59,85.31,5033.29,Month-to-month,DSL,Yes,Electronic check,South,Yes
+C01002,54,99.44,5369.76,Month-to-month,Fiber optic,Yes,Card,West,Yes
+C01003,41,133.88,5489.08,Two year,No internet,No,Electronic check,North,Yes
+C01004,64,34.4,2201.6,One year,Fiber optic,Yes,Bank transfer,South,No
+C01005,10,55.76,557.6,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C01006,67,58.44,3915.48,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01007,62,53.28,3303.36,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C01008,37,48.29,1786.73,Two year,Fiber optic,Yes,Bank transfer,East,No
+C01009,53,65.41,3466.73,Two year,No internet,Yes,Bank transfer,North,No
+C01010,38,45.23,1718.74,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01011,20,79.37,1587.4,One year,DSL,No,Electronic check,North,No
+C01012,58,73.14,4242.12,Month-to-month,Fiber optic,No,Card,South,No
+C01013,18,82.58,1486.44,One year,Fiber optic,No,Bank transfer,West,No
+C01014,23,83.17,1912.91,Two year,Fiber optic,Yes,Card,East,No
+C01015,38,85.27,3240.26,Month-to-month,Fiber optic,Yes,Card,North,No
+C01016,61,63.79,3891.19,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01017,28,118.67,3322.76,One year,Fiber optic,No,Electronic check,West,No
+C01018,36,77.16,2777.76,Month-to-month,DSL,Yes,Electronic check,North,No
+C01019,3,31.03,93.09,One year,DSL,Yes,Bank transfer,West,No
+C01020,9,49.95,449.55,Month-to-month,No internet,No,Bank transfer,South,No
+C01021,5,33.71,168.55,Two year,Fiber optic,No,Electronic check,South,Yes
+C01022,6,72.38,434.28,Month-to-month,DSL,Yes,Card,West,Yes
+C01023,63,69.32,4367.16,Month-to-month,DSL,No,Card,East,Yes
+C01024,61,61.69,3763.09,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C01025,60,116.24,6974.4,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01026,5,84.08,420.4,Month-to-month,DSL,Yes,Bank transfer,North,Yes
+C01027,6,87.97,527.82,One year,DSL,Yes,Card,South,No
+C01028,21,51.52,1081.92,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C01029,41,50.02,2050.82,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01030,25,72.81,1820.25,Month-to-month,No internet,No,Card,North,Yes
+C01031,36,75.81,2729.16,Month-to-month,Fiber optic,Yes,Bank transfer,East,Yes
+C01032,13,31.16,405.08,Two year,No internet,No,Card,West,No
+C01033,53,68.03,3605.59,Two year,DSL,No,Card,South,No
+C01034,23,72.31,1663.13,Month-to-month,DSL,Yes,Bank transfer,East,No
+C01035,5,67.27,336.35,One year,DSL,No,Bank transfer,North,No
+C01036,54,54.11,2921.94,One year,Fiber optic,No,Bank transfer,East,No
+C01037,66,60.13,3968.58,Two year,DSL,No,Card,West,No
+C01038,2,68.11,136.22,Month-to-month,DSL,Yes,Bank transfer,West,Yes
+C01039,32,74.0,2368.0,Month-to-month,DSL,No,Card,North,No
+C01040,60,85.31,5118.6,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C01041,51,95.78,4884.78,Two year,Fiber optic,No,Electronic check,East,No
+C01042,62,65.52,4062.24,One year,Fiber optic,No,Bank transfer,West,Yes
+C01043,30,61.96,1858.8,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01044,27,81.63,2204.01,Month-to-month,DSL,No,Bank transfer,West,Yes
+C01045,52,85.44,4442.88,One year,DSL,No,Electronic check,North,No
+C01046,12,62.45,749.4,Two year,DSL,No,Electronic check,East,No
+C01047,18,89.39,1609.02,Month-to-month,DSL,Yes,Electronic check,South,Yes
+C01048,44,93.55,4116.2,One year,Fiber optic,Yes,Bank transfer,East,No
+C01049,49,100.42,4920.58,Month-to-month,Fiber optic,Yes,Card,East,No
+C01050,9,111.12,1000.08,Month-to-month,Fiber optic,Yes,Bank transfer,South,Yes
+C01051,37,52.94,1958.78,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01052,27,72.31,1952.37,One year,Fiber optic,Yes,Bank transfer,West,No
+C01053,37,72.25,2673.25,Two year,Fiber optic,No,Electronic check,West,Yes
+C01054,70,69.84,4888.8,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01055,6,57.72,346.32,Month-to-month,DSL,No,Electronic check,South,Yes
+C01056,72,39.32,2831.04,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C01057,33,74.04,2443.32,Month-to-month,Fiber optic,No,Card,West,Yes
+C01058,56,55.1,3085.6,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01059,31,73.89,2290.59,Month-to-month,DSL,No,Bank transfer,East,No
+C01060,23,54.53,1254.19,Month-to-month,DSL,Yes,Electronic check,East,No
+C01061,56,47.81,2677.36,Month-to-month,Fiber optic,No,Card,North,No
+C01062,50,77.15,3857.5,Month-to-month,Fiber optic,Yes,Card,West,No
+C01063,11,75.32,828.52,One year,No internet,No,Card,South,No
+C01064,51,84.74,4321.74,Month-to-month,DSL,No,Bank transfer,East,No
+C01065,55,120.09,6604.95,One year,DSL,Yes,Card,South,No
+C01066,28,78.1,2186.8,Two year,DSL,No,Bank transfer,North,No
+C01067,67,82.67,5538.89,One year,DSL,Yes,Card,South,No
+C01068,47,48.29,2269.63,Month-to-month,No internet,No,Electronic check,East,No
+C01069,25,43.69,1092.25,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01070,1,106.82,106.82,One year,DSL,Yes,Electronic check,West,No
+C01071,49,51.68,2532.32,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01072,16,49.03,784.48,Month-to-month,DSL,Yes,Card,East,No
+C01073,55,71.14,3912.7,Month-to-month,Fiber optic,No,Card,West,No
+C01074,38,70.02,2660.76,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01075,34,52.14,1772.76,Month-to-month,No internet,Yes,Bank transfer,East,No
+C01076,12,65.29,783.48,One year,No internet,No,Electronic check,West,No
+C01077,52,99.05,5150.6,Month-to-month,Fiber optic,Yes,Electronic check,East,Yes
+C01078,12,54.27,651.24,Month-to-month,No internet,No,Bank transfer,West,No
+C01079,31,41.34,1281.54,One year,Fiber optic,No,Bank transfer,North,No
+C01080,61,92.74,5657.14,Month-to-month,Fiber optic,Yes,Card,South,No
+C01081,67,82.83,5549.61,One year,No internet,No,Card,West,No
+C01082,72,58.35,4201.2,Month-to-month,Fiber optic,Yes,Card,South,No
+C01083,69,37.19,2566.11,Month-to-month,Fiber optic,No,Card,North,No
+C01084,41,55.62,2280.42,Two year,DSL,No,Bank transfer,West,No
+C01085,15,70.8,1062.0,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C01086,61,97.64,5956.04,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01087,58,49.2,2853.6,Two year,Fiber optic,No,Bank transfer,North,No
+C01088,72,70.14,5050.08,One year,DSL,Yes,Electronic check,North,No
+C01089,47,86.85,4081.95,One year,Fiber optic,No,Electronic check,East,No
+C01090,11,19.61,215.71,Month-to-month,Fiber optic,Yes,Card,North,No
+C01091,37,94.74,3505.38,Month-to-month,DSL,No,Card,East,No
+C01092,33,45.99,1517.67,One year,Fiber optic,Yes,Bank transfer,South,No
+C01093,61,79.3,4837.3,Month-to-month,Fiber optic,No,Card,North,No
+C01094,29,77.43,2245.47,Month-to-month,DSL,No,Card,West,No
+C01095,24,95.86,2300.64,One year,DSL,No,Bank transfer,North,No
+C01096,6,84.12,504.72,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C01097,61,19.7,1201.7,Month-to-month,No internet,No,Card,North,Yes
+C01098,55,54.73,3010.15,Month-to-month,DSL,Yes,Card,East,No
+C01099,3,75.04,225.12,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C01100,32,67.71,2166.72,One year,DSL,No,Bank transfer,North,No
+C01101,35,82.51,2887.85,Two year,DSL,No,Bank transfer,West,No
+C01102,34,89.37,3038.58,Month-to-month,DSL,Yes,Card,South,No
+C01103,67,85.39,5721.13,Month-to-month,DSL,No,Card,East,No
+C01104,11,67.29,740.19,Month-to-month,DSL,Yes,Bank transfer,West,No
+C01105,23,31.38,721.74,Month-to-month,No internet,No,Card,North,Yes
+C01106,14,61.98,867.72,Month-to-month,DSL,Yes,Card,South,No
+C01107,18,81.16,1460.88,Two year,DSL,Yes,Electronic check,West,No
+C01108,66,48.01,3168.66,Month-to-month,DSL,Yes,Electronic check,North,No
+C01109,68,85.89,5840.52,Month-to-month,No internet,Yes,Bank transfer,North,No
+C01110,4,91.98,367.92,Two year,No internet,No,Card,South,Yes
+C01111,46,74.79,3440.34,Month-to-month,Fiber optic,No,Card,East,No
+C01112,17,18.0,306.0,Two year,Fiber optic,No,Bank transfer,West,No
+C01113,14,43.88,614.32,Month-to-month,DSL,No,Electronic check,East,No
+C01114,22,113.5,2497.0,Month-to-month,Fiber optic,Yes,Bank transfer,South,Yes
+C01115,14,59.98,839.72,Two year,DSL,Yes,Bank transfer,West,No
+C01116,36,28.35,1020.6,Month-to-month,DSL,No,Card,North,Yes
+C01117,72,99.18,7140.96,Month-to-month,No internet,No,Card,West,Yes
+C01118,43,72.29,3108.47,Month-to-month,Fiber optic,No,Card,South,Yes
+C01119,53,96.31,5104.43,One year,DSL,Yes,Bank transfer,South,No
+C01120,36,78.09,2811.24,One year,Fiber optic,No,Card,West,No
+C01121,2,82.09,164.18,Month-to-month,DSL,Yes,Card,East,No
+C01122,7,79.99,559.93,One year,Fiber optic,No,Bank transfer,South,No
+C01123,20,87.34,1746.8,One year,DSL,Yes,Bank transfer,South,No
+C01124,18,122.1,2197.8,Month-to-month,DSL,No,Electronic check,South,Yes
+C01125,61,93.36,5694.96,Month-to-month,DSL,No,Bank transfer,West,No
+C01126,61,37.23,2271.03,Month-to-month,DSL,No,Card,North,No
+C01127,62,81.83,5073.46,Month-to-month,Fiber optic,Yes,Electronic check,North,Yes
+C01128,46,97.11,4467.06,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C01129,41,98.46,4036.86,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C01130,47,62.61,2942.67,Month-to-month,No internet,No,Electronic check,West,No
+C01131,30,97.63,2928.9,Month-to-month,No internet,Yes,Bank transfer,North,Yes
+C01132,49,92.41,4528.09,One year,Fiber optic,Yes,Electronic check,West,No
+C01133,58,128.6,7458.8,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01134,55,55.5,3052.5,Two year,Fiber optic,Yes,Bank transfer,South,No
+C01135,45,60.84,2737.8,Two year,DSL,Yes,Electronic check,West,No
+C01136,5,65.27,326.35,One year,Fiber optic,No,Electronic check,West,Yes
+C01137,53,61.22,3244.66,Two year,Fiber optic,No,Electronic check,West,No
+C01138,27,52.42,1415.34,Two year,Fiber optic,No,Bank transfer,South,No
+C01139,54,18.0,972.0,Month-to-month,Fiber optic,Yes,Bank transfer,South,Yes
+C01140,39,62.44,2435.16,One year,Fiber optic,No,Electronic check,West,No
+C01141,64,80.13,5128.32,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01142,25,61.15,1528.75,One year,DSL,Yes,Card,North,No
+C01143,68,114.58,7791.44,Month-to-month,DSL,No,Card,East,No
+C01144,61,72.29,4409.69,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01145,24,100.4,2409.6,Month-to-month,DSL,No,Card,West,No
+C01146,35,77.75,2721.25,Two year,DSL,No,Electronic check,West,No
+C01147,39,90.18,3517.02,Month-to-month,DSL,No,Card,North,Yes
+C01148,56,78.14,4375.84,Month-to-month,No internet,No,Electronic check,West,No
+C01149,50,102.11,5105.5,Month-to-month,Fiber optic,Yes,Electronic check,West,Yes
+C01150,62,73.23,4540.26,Month-to-month,No internet,Yes,Card,West,No
+C01151,27,82.91,2238.57,Two year,DSL,No,Card,South,No
+C01152,37,80.06,2962.22,One year,DSL,No,Electronic check,East,No
+C01153,32,65.66,2101.12,Month-to-month,Fiber optic,No,Card,West,No
+C01154,66,80.91,5340.06,Month-to-month,Fiber optic,Yes,Card,West,No
+C01155,22,121.16,2665.52,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C01156,43,66.05,2840.15,Month-to-month,No internet,No,Electronic check,East,No
+C01157,9,81.23,731.07,One year,DSL,Yes,Card,South,Yes
+C01158,62,99.67,6179.54,One year,Fiber optic,No,Bank transfer,South,No
+C01159,28,97.09,2718.52,Month-to-month,DSL,No,Bank transfer,East,Yes
+C01160,25,72.26,1806.5,One year,Fiber optic,No,Bank transfer,South,No
+C01161,42,19.57,821.94,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C01162,36,83.37,3001.32,One year,DSL,Yes,Bank transfer,East,No
+C01163,62,23.17,1436.54,Month-to-month,DSL,No,Card,South,No
+C01164,39,104.34,4069.26,One year,DSL,No,Card,East,Yes
+C01165,38,75.73,2877.74,Month-to-month,DSL,No,Electronic check,South,No
+C01166,8,93.99,751.92,Two year,DSL,Yes,Card,West,Yes
+C01167,2,52.15,104.3,Month-to-month,DSL,Yes,Electronic check,West,Yes
+C01168,29,37.84,1097.36,Month-to-month,Fiber optic,No,Card,South,Yes
+C01169,72,77.74,5597.28,Month-to-month,DSL,Yes,Electronic check,East,No
+C01170,67,71.26,4774.42,Month-to-month,DSL,Yes,Bank transfer,North,No
+C01171,46,61.19,2814.74,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01172,46,73.86,3397.56,One year,Fiber optic,No,Electronic check,North,No
+C01173,29,132.88,3853.52,One year,Fiber optic,Yes,Bank transfer,West,No
+C01174,13,90.36,1174.68,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01175,1,95.09,95.09,One year,DSL,No,Bank transfer,North,Yes
+C01176,25,90.57,2264.25,One year,Fiber optic,No,Electronic check,North,Yes
+C01177,23,104.55,2404.65,Month-to-month,DSL,No,Electronic check,East,No
+C01178,14,67.82,949.48,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01179,19,26.8,509.2,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C01180,2,67.85,135.7,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01181,44,89.86,3953.84,One year,Fiber optic,No,Card,East,No
+C01182,67,50.66,3394.22,Two year,No internet,No,Bank transfer,South,No
+C01183,50,68.12,3406.0,One year,Fiber optic,No,Card,West,No
+C01184,33,56.78,1873.74,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01185,31,105.04,3256.24,One year,Fiber optic,Yes,Electronic check,West,No
+C01186,23,88.49,2035.27,One year,Fiber optic,Yes,Card,South,No
+C01187,11,86.33,949.63,Month-to-month,DSL,No,Electronic check,South,Yes
+C01188,44,85.68,3769.92,Two year,DSL,Yes,Bank transfer,West,No
+C01189,41,71.18,2918.38,Month-to-month,Fiber optic,No,Card,North,No
+C01190,1,76.35,76.35,Month-to-month,DSL,No,Electronic check,North,No
+C01191,30,45.93,1377.9,Month-to-month,DSL,No,Card,North,No
+C01192,21,23.9,501.9,Month-to-month,DSL,Yes,Bank transfer,East,No
+C01193,13,75.3,978.9,Two year,DSL,No,Bank transfer,North,Yes
+C01194,51,79.13,4035.63,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C01195,38,98.6,3746.8,Month-to-month,DSL,No,Bank transfer,North,No
+C01196,46,106.57,4902.22,Month-to-month,DSL,Yes,Card,West,Yes
+C01197,52,106.54,5540.08,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C01198,71,50.04,3552.84,Month-to-month,No internet,No,Electronic check,North,No
+C01199,58,64.25,3726.5,Month-to-month,No internet,No,Electronic check,East,No
+C01200,45,82.57,3715.65,One year,Fiber optic,No,Card,South,No
+C01201,64,127.7,8172.8,Month-to-month,DSL,Yes,Bank transfer,South,No
+C01202,35,104.56,3659.6,One year,DSL,No,Electronic check,East,No
+C01203,71,96.63,6860.73,Month-to-month,DSL,No,Card,West,No
+C01204,55,63.47,3490.85,One year,DSL,No,Card,West,No
+C01205,47,52.57,2470.79,One year,No internet,Yes,Electronic check,South,No
+C01206,66,89.36,5897.76,Month-to-month,DSL,No,Bank transfer,West,No
+C01207,38,47.79,1816.02,Month-to-month,DSL,No,Bank transfer,North,No
+C01208,52,66.75,3471.0,Two year,Fiber optic,No,Bank transfer,West,No
+C01209,21,69.47,1458.87,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01210,70,107.04,7492.8,One year,No internet,Yes,Card,East,No
+C01211,45,64.2,2889.0,Month-to-month,DSL,No,Electronic check,East,No
+C01212,57,18.34,1045.38,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01213,34,83.1,2825.4,Month-to-month,No internet,Yes,Bank transfer,North,Yes
+C01214,63,56.62,3567.06,Two year,DSL,No,Card,West,No
+C01215,6,72.94,437.64,Month-to-month,DSL,Yes,Card,East,No
+C01216,9,70.09,630.81,One year,Fiber optic,No,Bank transfer,West,No
+C01217,37,65.98,2441.26,One year,DSL,Yes,Card,North,No
+C01218,53,89.39,4737.67,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01219,59,38.28,2258.52,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C01220,32,60.63,1940.16,Month-to-month,DSL,No,Card,West,No
+C01221,47,87.05,4091.35,Month-to-month,No internet,No,Card,West,Yes
+C01222,40,58.49,2339.6,One year,Fiber optic,No,Bank transfer,West,No
+C01223,70,36.61,2562.7,Month-to-month,No internet,Yes,Card,West,No
+C01224,48,86.71,4162.08,Month-to-month,No internet,No,Electronic check,North,Yes
+C01225,31,96.71,2998.01,One year,Fiber optic,No,Card,South,No
+C01226,70,71.01,4970.7,One year,Fiber optic,No,Bank transfer,South,Yes
+C01227,8,28.86,230.88,Month-to-month,DSL,No,Card,East,No
+C01228,71,87.53,6214.63,One year,DSL,Yes,Electronic check,West,No
+C01229,12,35.48,425.76,Month-to-month,Fiber optic,No,Card,East,No
+C01230,21,78.79,1654.59,One year,DSL,No,Bank transfer,East,No
+C01231,60,52.48,3148.8,Month-to-month,DSL,No,Electronic check,West,Yes
+C01232,53,46.48,2463.44,Month-to-month,DSL,No,Bank transfer,North,No
+C01233,70,62.28,4359.6,Month-to-month,DSL,No,Card,East,No
+C01234,54,67.97,3670.38,One year,Fiber optic,Yes,Card,East,No
+C01235,46,57.83,2660.18,One year,Fiber optic,No,Bank transfer,North,No
+C01236,25,84.95,2123.75,Month-to-month,Fiber optic,Yes,Card,East,No
+C01237,1,62.19,62.19,Two year,No internet,Yes,Bank transfer,West,No
+C01238,9,93.56,842.04,Two year,No internet,Yes,Bank transfer,West,No
+C01239,22,78.19,1720.18,Month-to-month,DSL,No,Bank transfer,West,No
+C01240,3,56.65,169.95,One year,Fiber optic,No,Electronic check,West,Yes
+C01241,37,52.95,1959.15,Month-to-month,DSL,Yes,Electronic check,South,Yes
+C01242,56,35.76,2002.56,Two year,Fiber optic,Yes,Card,North,No
+C01243,70,78.4,5488.0,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01244,36,64.2,2311.2,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01245,64,19.81,1267.84,Month-to-month,DSL,No,Card,East,No
+C01246,71,60.21,4274.91,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01247,62,52.18,3235.16,One year,DSL,No,Bank transfer,West,No
+C01248,34,106.66,3626.44,Month-to-month,No internet,No,Bank transfer,West,No
+C01249,24,34.54,828.96,Month-to-month,DSL,No,Bank transfer,West,No
+C01250,71,40.29,2860.59,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C01251,18,96.42,1735.56,Two year,No internet,Yes,Bank transfer,West,No
+C01252,30,101.85,3055.5,One year,DSL,Yes,Electronic check,East,No
+C01253,6,55.61,333.66,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C01254,58,58.09,3369.22,Month-to-month,DSL,Yes,Bank transfer,East,No
+C01255,47,85.56,4021.32,Month-to-month,No internet,No,Card,South,No
+C01256,7,20.8,145.6,Two year,Fiber optic,Yes,Card,East,No
+C01257,16,31.05,496.8,One year,DSL,Yes,Bank transfer,North,No
+C01258,40,65.82,2632.8,One year,Fiber optic,Yes,Card,East,No
+C01259,39,106.1,4137.9,Two year,Fiber optic,No,Electronic check,East,No
+C01260,58,62.41,3619.78,Month-to-month,DSL,No,Card,East,Yes
+C01261,20,74.22,1484.4,One year,Fiber optic,No,Card,West,No
+C01262,67,96.94,6494.98,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C01263,33,118.35,3905.55,Month-to-month,Fiber optic,No,Card,East,No
+C01264,60,59.31,3558.6,Month-to-month,Fiber optic,No,Card,North,No
+C01265,18,71.63,1289.34,Month-to-month,Fiber optic,No,Card,West,No
+C01266,3,112.09,336.27,Two year,DSL,No,Electronic check,South,Yes
+C01267,4,38.51,154.04,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C01268,27,94.61,2554.47,One year,Fiber optic,No,Card,East,No
+C01269,69,49.6,3422.4,One year,No internet,Yes,Bank transfer,West,No
+C01270,4,74.25,297.0,One year,No internet,Yes,Bank transfer,South,No
+C01271,27,66.66,1799.82,Two year,Fiber optic,No,Electronic check,South,Yes
+C01272,8,50.92,407.36,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C01273,68,50.37,3425.16,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01274,49,78.08,3825.92,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01275,55,93.9,5164.5,Month-to-month,Fiber optic,No,Card,South,Yes
+C01276,52,69.15,3595.8,Two year,No internet,Yes,Bank transfer,West,No
+C01277,48,73.54,3529.92,Month-to-month,DSL,No,Bank transfer,West,No
+C01278,56,84.57,4735.92,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01279,1,50.62,50.62,Month-to-month,No internet,Yes,Bank transfer,South,Yes
+C01280,63,88.27,5561.01,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C01281,54,90.03,4861.62,One year,Fiber optic,No,Bank transfer,North,Yes
+C01282,54,129.28,6981.12,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01283,29,63.73,1848.17,One year,Fiber optic,Yes,Electronic check,North,No
+C01284,58,61.92,3591.36,One year,No internet,Yes,Card,East,No
+C01285,28,88.92,2489.76,One year,Fiber optic,No,Bank transfer,South,No
+C01286,4,90.02,360.08,Month-to-month,DSL,Yes,Electronic check,South,No
+C01287,66,60.23,3975.18,One year,Fiber optic,Yes,Bank transfer,North,No
+C01288,17,63.13,1073.21,Month-to-month,No internet,No,Electronic check,East,No
+C01289,8,83.9,671.2,Month-to-month,DSL,Yes,Bank transfer,West,No
+C01290,45,53.79,2420.55,One year,DSL,Yes,Electronic check,North,No
+C01291,17,62.97,1070.49,One year,Fiber optic,No,Bank transfer,East,No
+C01292,62,73.97,4586.14,Month-to-month,No internet,No,Bank transfer,West,No
+C01293,32,93.91,3005.12,Two year,DSL,No,Card,East,No
+C01294,1,58.7,58.7,Month-to-month,Fiber optic,No,Card,East,No
+C01295,69,31.47,2171.43,One year,No internet,No,Card,North,No
+C01296,38,29.83,1133.54,Two year,Fiber optic,No,Electronic check,West,No
+C01297,19,44.29,841.51,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01298,49,43.11,2112.39,One year,DSL,No,Bank transfer,East,Yes
+C01299,39,68.6,2675.4,One year,Fiber optic,No,Bank transfer,West,No
+C01300,3,45.84,137.52,One year,Fiber optic,No,Bank transfer,East,No
+C01301,55,56.54,3109.7,One year,Fiber optic,No,Electronic check,East,No
+C01302,29,54.97,1594.13,One year,Fiber optic,Yes,Bank transfer,West,No
+C01303,51,62.31,3177.81,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C01304,65,101.1,6571.5,One year,Fiber optic,No,Bank transfer,North,No
+C01305,44,86.56,3808.64,Month-to-month,No internet,Yes,Bank transfer,North,No
+C01306,49,72.35,3545.15,Two year,DSL,Yes,Bank transfer,East,No
+C01307,19,61.86,1175.34,Month-to-month,DSL,No,Card,North,No
+C01308,18,62.47,1124.46,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C01309,30,79.21,2376.3,Two year,DSL,No,Bank transfer,South,No
+C01310,62,84.85,5260.7,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01311,38,52.03,1977.14,Month-to-month,Fiber optic,Yes,Bank transfer,East,Yes
+C01312,26,72.8,1892.8,One year,DSL,Yes,Bank transfer,North,No
+C01313,57,27.3,1556.1,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C01314,62,76.66,4752.92,Month-to-month,DSL,Yes,Card,South,No
+C01315,65,88.77,5770.05,Month-to-month,No internet,No,Card,North,Yes
+C01316,22,65.84,1448.48,Month-to-month,DSL,Yes,Electronic check,East,No
+C01317,52,111.96,5821.92,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C01318,43,52.61,2262.23,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C01319,33,76.78,2533.74,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01320,29,71.21,2065.09,Month-to-month,DSL,No,Bank transfer,North,No
+C01321,9,69.79,628.11,Month-to-month,No internet,No,Electronic check,West,Yes
+C01322,20,69.48,1389.6,One year,No internet,Yes,Bank transfer,South,No
+C01323,40,74.36,2974.4,One year,Fiber optic,Yes,Electronic check,West,No
+C01324,64,90.66,5802.24,Month-to-month,DSL,No,Bank transfer,West,No
+C01325,63,102.31,6445.53,Month-to-month,DSL,No,Bank transfer,West,Yes
+C01326,14,71.95,1007.3,Two year,DSL,No,Electronic check,North,No
+C01327,49,89.94,4407.06,One year,DSL,No,Bank transfer,West,No
+C01328,7,56.56,395.92,Month-to-month,Fiber optic,Yes,Card,South,Yes
+C01329,49,88.85,4353.65,Month-to-month,Fiber optic,Yes,Card,West,No
+C01330,25,55.24,1381.0,Month-to-month,No internet,No,Electronic check,West,No
+C01331,33,95.99,3167.67,One year,Fiber optic,No,Bank transfer,East,No
+C01332,52,120.63,6272.76,Two year,Fiber optic,No,Card,West,No
+C01333,31,69.31,2148.61,Two year,Fiber optic,Yes,Electronic check,East,No
+C01334,59,23.76,1401.84,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01335,39,59.94,2337.66,Month-to-month,No internet,No,Bank transfer,West,No
+C01336,72,99.1,7135.2,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C01337,46,84.17,3871.82,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01338,22,77.48,1704.56,Month-to-month,DSL,No,Card,North,No
+C01339,56,94.19,5274.64,One year,DSL,Yes,Card,East,Yes
+C01340,30,82.66,2479.8,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C01341,39,98.79,3852.81,Two year,Fiber optic,Yes,Bank transfer,East,No
+C01342,10,92.23,922.3,Month-to-month,Fiber optic,No,Card,South,Yes
+C01343,9,105.48,949.32,Month-to-month,Fiber optic,Yes,Card,South,No
+C01344,42,79.89,3355.38,Two year,Fiber optic,Yes,Electronic check,South,No
+C01345,14,91.92,1286.88,One year,Fiber optic,Yes,Bank transfer,South,Yes
+C01346,72,65.24,4697.28,Month-to-month,DSL,Yes,Electronic check,South,No
+C01347,62,58.77,3643.74,One year,No internet,Yes,Bank transfer,North,No
+C01348,51,109.55,5587.05,Month-to-month,No internet,No,Bank transfer,East,Yes
+C01349,53,76.76,4068.28,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C01350,43,89.71,3857.53,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01351,5,74.72,373.6,Month-to-month,No internet,Yes,Electronic check,South,No
+C01352,29,59.1,1713.9,One year,DSL,No,Electronic check,West,No
+C01353,36,72.24,2600.64,Month-to-month,DSL,Yes,Electronic check,East,No
+C01354,66,103.59,6836.94,One year,Fiber optic,No,Electronic check,South,No
+C01355,16,84.22,1347.52,One year,Fiber optic,No,Card,East,No
+C01356,36,34.35,1236.6,Month-to-month,DSL,No,Bank transfer,East,No
+C01357,25,67.26,1681.5,Month-to-month,DSL,Yes,Electronic check,South,No
+C01358,10,111.21,1112.1,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01359,8,67.3,538.4,One year,No internet,No,Bank transfer,East,No
+C01360,27,32.39,874.53,One year,DSL,Yes,Card,North,No
+C01361,6,113.65,681.9,One year,DSL,No,Card,West,Yes
+C01362,5,87.01,435.05,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C01363,26,70.46,1831.96,Month-to-month,DSL,Yes,Card,North,No
+C01364,15,63.83,957.45,Month-to-month,DSL,No,Bank transfer,South,Yes
+C01365,40,95.81,3832.4,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01366,2,60.08,120.16,One year,DSL,Yes,Electronic check,West,No
+C01367,22,97.26,2139.72,Month-to-month,DSL,No,Electronic check,East,No
+C01368,33,83.93,2769.69,Month-to-month,DSL,Yes,Bank transfer,North,Yes
+C01369,70,77.38,5416.6,Month-to-month,Fiber optic,Yes,Card,South,No
+C01370,46,75.2,3459.2,Month-to-month,No internet,Yes,Bank transfer,West,No
+C01371,64,68.15,4361.6,One year,Fiber optic,No,Electronic check,East,No
+C01372,25,95.0,2375.0,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01373,33,52.96,1747.68,Two year,Fiber optic,No,Bank transfer,East,No
+C01374,31,36.32,1125.92,Two year,Fiber optic,No,Electronic check,East,No
+C01375,64,85.52,5473.28,Two year,Fiber optic,No,Bank transfer,North,No
+C01376,70,85.89,6012.3,One year,DSL,No,Bank transfer,East,No
+C01377,70,82.57,5779.9,One year,DSL,No,Bank transfer,East,Yes
+C01378,55,80.97,4453.35,One year,Fiber optic,Yes,Electronic check,North,No
+C01379,37,64.95,2403.15,Month-to-month,No internet,No,Bank transfer,East,Yes
+C01380,39,89.32,3483.48,Month-to-month,Fiber optic,No,Card,North,No
+C01381,71,71.0,5041.0,One year,DSL,No,Bank transfer,North,No
+C01382,21,61.28,1286.88,Month-to-month,No internet,No,Electronic check,West,No
+C01383,25,65.14,1628.5,Month-to-month,DSL,No,Electronic check,South,No
+C01384,65,116.45,7569.25,Two year,DSL,Yes,Electronic check,South,No
+C01385,28,33.83,947.24,Month-to-month,DSL,No,Electronic check,East,Yes
+C01386,17,83.0,1411.0,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C01387,41,35.06,1437.46,One year,Fiber optic,No,Bank transfer,East,No
+C01388,24,69.62,1670.88,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01389,65,62.46,4059.9,Two year,Fiber optic,Yes,Bank transfer,East,No
+C01390,66,26.13,1724.58,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C01391,23,80.56,1852.88,Two year,Fiber optic,No,Bank transfer,North,No
+C01392,39,63.64,2481.96,One year,No internet,No,Card,South,No
+C01393,71,25.82,1833.22,Month-to-month,No internet,No,Card,South,No
+C01394,54,90.47,4885.38,Month-to-month,DSL,Yes,Card,South,No
+C01395,16,103.57,1657.12,Month-to-month,DSL,Yes,Bank transfer,North,No
+C01396,43,104.78,4505.54,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01397,45,79.9,3595.5,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C01398,48,73.01,3504.48,Two year,DSL,No,Electronic check,West,No
+C01399,2,101.22,202.44,Month-to-month,DSL,No,Electronic check,South,Yes
+C01400,22,109.01,2398.22,Two year,Fiber optic,No,Card,West,No
+C01401,62,96.94,6010.28,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01402,18,51.29,923.22,Two year,DSL,Yes,Electronic check,South,No
+C01403,22,76.43,1681.46,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C01404,24,81.67,1960.08,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C01405,13,32.19,418.47,One year,Fiber optic,Yes,Card,East,No
+C01406,12,82.33,987.96,Month-to-month,DSL,Yes,Electronic check,North,Yes
+C01407,25,122.01,3050.25,One year,No internet,Yes,Card,South,Yes
+C01408,63,86.08,5423.04,Month-to-month,DSL,Yes,Electronic check,West,No
+C01409,1,104.42,104.42,Month-to-month,DSL,No,Electronic check,North,No
+C01410,21,76.02,1596.42,Month-to-month,DSL,No,Electronic check,West,Yes
+C01411,5,70.39,351.95,One year,Fiber optic,No,Bank transfer,West,No
+C01412,41,80.39,3295.99,Month-to-month,DSL,No,Electronic check,North,No
+C01413,19,54.05,1026.95,Month-to-month,DSL,Yes,Electronic check,East,No
+C01414,58,50.8,2946.4,Month-to-month,DSL,No,Electronic check,East,No
+C01415,43,99.86,4293.98,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01416,57,102.19,5824.83,Month-to-month,No internet,No,Bank transfer,West,Yes
+C01417,46,50.2,2309.2,Two year,No internet,Yes,Electronic check,North,No
+C01418,32,93.3,2985.6,Month-to-month,Fiber optic,No,Card,South,Yes
+C01419,62,70.09,4345.58,One year,Fiber optic,Yes,Card,West,No
+C01420,35,79.48,2781.8,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C01421,69,82.12,5666.28,Month-to-month,DSL,Yes,Bank transfer,North,Yes
+C01422,72,93.88,6759.36,Month-to-month,DSL,No,Electronic check,East,Yes
+C01423,43,73.82,3174.26,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C01424,49,103.02,5047.98,Month-to-month,DSL,No,Card,North,Yes
+C01425,19,78.81,1497.39,Month-to-month,Fiber optic,No,Card,West,Yes
+C01426,59,85.73,5058.07,Month-to-month,Fiber optic,Yes,Electronic check,North,Yes
+C01427,49,53.67,2629.83,Two year,Fiber optic,Yes,Bank transfer,West,No
+C01428,65,119.49,7766.85,Month-to-month,DSL,Yes,Card,North,No
+C01429,20,82.34,1646.8,Month-to-month,DSL,No,Bank transfer,North,No
+C01430,57,87.69,4998.33,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01431,34,36.62,1245.08,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01432,14,53.9,754.6,One year,No internet,Yes,Bank transfer,South,No
+C01433,13,99.23,1289.99,Month-to-month,DSL,Yes,Bank transfer,South,Yes
+C01434,41,78.31,3210.71,One year,No internet,Yes,Electronic check,East,No
+C01435,24,29.9,717.6,Month-to-month,DSL,No,Bank transfer,South,No
+C01436,8,94.84,758.72,Month-to-month,DSL,Yes,Electronic check,North,Yes
+C01437,31,60.04,1861.24,Two year,Fiber optic,Yes,Electronic check,North,No
+C01438,48,103.05,4946.4,Month-to-month,DSL,No,Bank transfer,North,Yes
+C01439,23,70.07,1611.61,One year,Fiber optic,No,Bank transfer,North,No
+C01440,69,76.5,5278.5,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01441,57,97.94,5582.58,Two year,Fiber optic,Yes,Card,South,No
+C01442,37,52.26,1933.62,Month-to-month,Fiber optic,No,Card,North,No
+C01443,68,50.16,3410.88,Month-to-month,No internet,No,Card,South,No
+C01444,32,67.68,2165.76,One year,No internet,No,Electronic check,East,No
+C01445,11,90.2,992.2,Month-to-month,DSL,Yes,Electronic check,South,Yes
+C01446,3,42.72,128.16,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01447,68,35.3,2400.4,Two year,No internet,No,Card,East,No
+C01448,70,90.12,6308.4,One year,DSL,No,Card,East,No
+C01449,54,58.73,3171.42,One year,Fiber optic,No,Card,East,No
+C01450,8,63.37,506.96,One year,DSL,No,Card,South,Yes
+C01451,22,31.15,685.3,Two year,DSL,No,Card,South,No
+C01452,3,57.06,171.18,Two year,Fiber optic,No,Bank transfer,West,Yes
+C01453,4,71.83,287.32,One year,DSL,Yes,Electronic check,West,Yes
+C01454,18,92.47,1664.46,Month-to-month,DSL,Yes,Card,North,No
+C01455,42,55.03,2311.26,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01456,5,108.46,542.3,One year,Fiber optic,No,Electronic check,West,No
+C01457,71,56.94,4042.74,Two year,DSL,No,Card,West,No
+C01458,33,56.97,1880.01,Month-to-month,DSL,No,Card,South,No
+C01459,19,105.82,2010.58,Month-to-month,No internet,No,Bank transfer,East,Yes
+C01460,38,76.65,2912.7,Month-to-month,DSL,No,Electronic check,North,No
+C01461,57,59.86,3412.02,Month-to-month,DSL,Yes,Electronic check,North,No
+C01462,23,68.59,1577.57,Two year,DSL,No,Electronic check,East,No
+C01463,4,101.77,407.08,Month-to-month,DSL,Yes,Card,North,No
+C01464,4,104.26,417.04,One year,DSL,No,Electronic check,North,No
+C01465,62,54.03,3349.86,One year,Fiber optic,No,Electronic check,South,No
+C01466,9,71.07,639.63,Two year,DSL,Yes,Bank transfer,South,No
+C01467,46,73.98,3403.08,Month-to-month,DSL,Yes,Card,North,No
+C01468,28,50.3,1408.4,Two year,DSL,Yes,Card,West,No
+C01469,56,70.77,3963.12,One year,No internet,No,Card,East,No
+C01470,5,72.12,360.6,One year,DSL,No,Electronic check,West,No
+C01471,65,97.08,6310.2,Month-to-month,Fiber optic,Yes,Card,West,No
+C01472,51,98.56,5026.56,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01473,33,64.76,2137.08,One year,Fiber optic,Yes,Card,South,No
+C01474,15,67.29,1009.35,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01475,71,86.61,6149.31,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C01476,22,59.13,1300.86,One year,Fiber optic,Yes,Bank transfer,South,No
+C01477,36,84.95,3058.2,One year,Fiber optic,Yes,Bank transfer,South,No
+C01478,29,70.07,2032.03,Month-to-month,Fiber optic,No,Card,North,Yes
+C01479,17,50.67,861.39,Month-to-month,DSL,No,Card,West,No
+C01480,30,50.95,1528.5,Month-to-month,DSL,Yes,Electronic check,West,Yes
+C01481,11,103.84,1142.24,Two year,Fiber optic,No,Electronic check,East,Yes
+C01482,1,68.56,68.56,Two year,Fiber optic,No,Electronic check,North,No
+C01483,21,108.09,2269.89,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C01484,9,60.7,546.3,Month-to-month,Fiber optic,No,Card,North,No
+C01485,30,78.41,2352.3,Month-to-month,Fiber optic,No,Card,North,No
+C01486,63,124.64,7852.32,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C01487,12,48.74,584.88,Two year,Fiber optic,No,Card,South,Yes
+C01488,1,30.25,30.25,Month-to-month,No internet,Yes,Card,South,No
+C01489,8,100.3,802.4,Month-to-month,DSL,Yes,Card,West,Yes
+C01490,37,53.81,1990.97,Month-to-month,DSL,Yes,Bank transfer,South,No
+C01491,20,71.54,1430.8,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01492,36,59.11,2127.96,Two year,Fiber optic,No,Bank transfer,South,No
+C01493,3,77.9,233.7,One year,No internet,No,Electronic check,East,No
+C01494,24,51.09,1226.16,One year,Fiber optic,Yes,Bank transfer,East,No
+C01495,30,68.04,2041.2,Month-to-month,DSL,No,Electronic check,West,Yes
+C01496,32,81.9,2620.8,Two year,No internet,No,Card,West,No
+C01497,40,49.82,1992.8,Month-to-month,DSL,Yes,Bank transfer,West,No
+C01498,57,56.6,3226.2,Two year,Fiber optic,Yes,Card,West,No
+C01499,34,64.36,2188.24,Two year,DSL,No,Electronic check,North,No
+C01500,61,40.57,2474.77,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C01501,39,62.7,2445.3,Two year,Fiber optic,No,Card,South,No
+C01502,19,74.61,1417.59,Month-to-month,Fiber optic,No,Card,North,Yes
+C01503,17,63.21,1074.57,One year,No internet,Yes,Bank transfer,South,No
+C01504,24,66.03,1584.72,Month-to-month,DSL,No,Bank transfer,East,No
+C01505,44,71.56,3148.64,Month-to-month,Fiber optic,No,Card,South,No
+C01506,18,57.57,1036.26,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C01507,66,87.2,5755.2,Month-to-month,DSL,No,Electronic check,West,Yes
+C01508,35,103.59,3625.65,Month-to-month,No internet,No,Electronic check,South,No
+C01509,63,61.78,3892.14,Month-to-month,Fiber optic,No,Card,West,No
+C01510,50,82.67,4133.5,One year,Fiber optic,Yes,Electronic check,East,No
+C01511,25,66.73,1668.25,Month-to-month,No internet,No,Electronic check,East,No
+C01512,17,80.04,1360.68,Month-to-month,No internet,Yes,Card,West,No
+C01513,54,106.45,5748.3,Two year,No internet,No,Card,South,Yes
+C01514,24,83.19,1996.56,Two year,Fiber optic,No,Card,North,No
+C01515,18,32.98,593.64,Month-to-month,Fiber optic,Yes,Electronic check,West,Yes
+C01516,67,81.99,5493.33,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01517,35,99.12,3469.2,One year,Fiber optic,Yes,Bank transfer,South,No
+C01518,4,67.12,268.48,One year,No internet,Yes,Electronic check,East,No
+C01519,36,93.9,3380.4,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C01520,34,56.82,1931.88,One year,DSL,No,Electronic check,West,No
+C01521,63,39.32,2477.16,Month-to-month,No internet,Yes,Electronic check,East,No
+C01522,52,75.11,3905.72,Month-to-month,No internet,No,Electronic check,South,Yes
+C01523,14,33.36,467.04,One year,DSL,No,Bank transfer,East,No
+C01524,11,66.73,734.03,One year,No internet,Yes,Bank transfer,West,Yes
+C01525,44,100.31,4413.64,Two year,Fiber optic,No,Card,South,Yes
+C01526,4,29.99,119.96,Month-to-month,Fiber optic,Yes,Electronic check,West,Yes
+C01527,23,43.85,1008.55,Month-to-month,Fiber optic,No,Card,North,Yes
+C01528,10,49.3,493.0,Month-to-month,No internet,Yes,Bank transfer,North,Yes
+C01529,2,70.61,141.22,Month-to-month,No internet,No,Bank transfer,West,Yes
+C01530,67,63.95,4284.65,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01531,7,102.78,719.46,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C01532,1,93.0,93.0,Month-to-month,Fiber optic,Yes,Electronic check,East,Yes
+C01533,68,82.9,5637.2,One year,Fiber optic,Yes,Electronic check,South,No
+C01534,14,75.2,1052.8,Month-to-month,DSL,Yes,Electronic check,South,No
+C01535,59,80.65,4758.35,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01536,3,53.04,159.12,One year,DSL,No,Bank transfer,South,No
+C01537,12,90.86,1090.32,Month-to-month,DSL,No,Electronic check,West,No
+C01538,8,47.54,380.32,Two year,Fiber optic,No,Bank transfer,South,No
+C01539,51,90.38,4609.38,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C01540,45,98.1,4414.5,Month-to-month,No internet,No,Card,West,No
+C01541,35,76.64,2682.4,Two year,DSL,Yes,Bank transfer,East,No
+C01542,18,68.12,1226.16,One year,Fiber optic,Yes,Bank transfer,North,No
+C01543,7,80.81,565.67,One year,Fiber optic,Yes,Card,East,No
+C01544,41,18.0,738.0,One year,No internet,Yes,Electronic check,East,No
+C01545,17,78.65,1337.05,Month-to-month,DSL,Yes,Electronic check,East,No
+C01546,43,69.51,2988.93,One year,DSL,Yes,Electronic check,North,Yes
+C01547,50,70.89,3544.5,Two year,DSL,Yes,Card,South,Yes
+C01548,62,87.54,5427.48,Two year,No internet,No,Card,East,No
+C01549,36,70.36,2532.96,Month-to-month,Fiber optic,Yes,Card,East,No
+C01550,1,46.92,46.92,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C01551,21,68.89,1446.69,One year,Fiber optic,Yes,Electronic check,West,No
+C01552,62,73.49,4556.38,Month-to-month,DSL,No,Bank transfer,East,No
+C01553,39,74.53,2906.67,Month-to-month,No internet,No,Card,South,No
+C01554,45,75.56,3400.2,Month-to-month,No internet,No,Bank transfer,East,No
+C01555,33,94.87,3130.71,Month-to-month,DSL,Yes,Electronic check,South,No
+C01556,12,48.11,577.32,Month-to-month,DSL,Yes,Bank transfer,South,No
+C01557,65,75.87,4931.55,Month-to-month,No internet,Yes,Card,East,No
+C01558,56,100.38,5621.28,Month-to-month,No internet,Yes,Bank transfer,South,No
+C01559,72,33.84,2436.48,Month-to-month,DSL,No,Electronic check,East,No
+C01560,62,75.95,4708.9,Two year,Fiber optic,No,Electronic check,East,No
+C01561,21,59.12,1241.52,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01562,19,63.84,1212.96,Month-to-month,No internet,Yes,Electronic check,North,No
+C01563,18,52.09,937.62,Month-to-month,DSL,No,Card,South,No
+C01564,67,68.27,4574.09,Month-to-month,DSL,No,Electronic check,West,No
+C01565,41,112.51,4612.91,Two year,DSL,Yes,Card,South,No
+C01566,33,44.18,1457.94,Two year,Fiber optic,Yes,Bank transfer,East,No
+C01567,70,46.27,3238.9,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01568,44,43.36,1907.84,Month-to-month,DSL,Yes,Electronic check,West,No
+C01569,66,110.0,7260.0,Month-to-month,Fiber optic,No,Card,North,No
+C01570,71,61.83,4389.93,Month-to-month,DSL,No,Card,South,Yes
+C01571,6,71.44,428.64,Month-to-month,DSL,Yes,Electronic check,South,No
+C01572,27,63.14,1704.78,Month-to-month,DSL,No,Bank transfer,East,Yes
+C01573,53,51.22,2714.66,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C01574,59,66.83,3942.97,One year,DSL,Yes,Bank transfer,North,No
+C01575,11,126.08,1386.88,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C01576,23,102.63,2360.49,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C01577,40,53.24,2129.6,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C01578,58,86.25,5002.5,Month-to-month,Fiber optic,Yes,Electronic check,East,Yes
+C01579,9,53.71,483.39,Month-to-month,No internet,No,Electronic check,North,No
+C01580,44,32.92,1448.48,Month-to-month,No internet,Yes,Card,East,No
+C01581,22,94.43,2077.46,Month-to-month,Fiber optic,No,Card,South,No
+C01582,16,97.52,1560.32,Month-to-month,DSL,No,Electronic check,East,No
+C01583,38,95.01,3610.38,One year,DSL,No,Bank transfer,North,No
+C01584,30,61.66,1849.8,Two year,DSL,No,Card,South,No
+C01585,46,68.33,3143.18,Month-to-month,No internet,No,Card,East,Yes
+C01586,23,88.49,2035.27,Month-to-month,DSL,Yes,Bank transfer,East,No
+C01587,60,80.61,4836.6,One year,Fiber optic,No,Bank transfer,West,No
+C01588,6,63.34,380.04,One year,Fiber optic,No,Electronic check,West,No
+C01589,63,36.38,2291.94,Month-to-month,DSL,No,Electronic check,North,Yes
+C01590,3,74.51,223.53,Month-to-month,No internet,No,Electronic check,North,Yes
+C01591,53,95.74,5074.22,Month-to-month,DSL,No,Bank transfer,South,No
+C01592,25,45.65,1141.25,One year,Fiber optic,No,Electronic check,West,No
+C01593,28,86.05,2409.4,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01594,2,79.29,158.58,Month-to-month,No internet,No,Electronic check,West,No
+C01595,51,88.5,4513.5,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C01596,12,91.18,1094.16,Month-to-month,DSL,No,Card,West,Yes
+C01597,48,56.72,2722.56,Month-to-month,DSL,Yes,Card,North,No
+C01598,53,36.43,1930.79,One year,Fiber optic,No,Electronic check,West,No
+C01599,61,60.26,3675.86,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01600,51,91.56,4669.56,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01601,22,60.08,1321.76,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01602,54,56.73,3063.42,Two year,DSL,No,Bank transfer,East,No
+C01603,60,31.93,1915.8,Month-to-month,DSL,Yes,Card,East,No
+C01604,23,110.56,2542.88,Month-to-month,Fiber optic,Yes,Card,North,No
+C01605,9,90.17,811.53,Month-to-month,DSL,No,Electronic check,North,No
+C01606,65,88.94,5781.1,One year,Fiber optic,No,Card,West,No
+C01607,11,93.29,1026.19,One year,Fiber optic,No,Bank transfer,West,No
+C01608,43,84.69,3641.67,Two year,DSL,Yes,Electronic check,North,No
+C01609,18,66.62,1199.16,One year,DSL,Yes,Bank transfer,West,No
+C01610,10,68.4,684.0,Month-to-month,DSL,No,Electronic check,West,Yes
+C01611,56,62.59,3505.04,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01612,11,129.96,1429.56,Month-to-month,DSL,No,Electronic check,North,Yes
+C01613,49,84.23,4127.27,One year,Fiber optic,No,Card,East,No
+C01614,50,61.8,3090.0,One year,No internet,No,Bank transfer,North,No
+C01615,5,82.24,411.2,Month-to-month,DSL,No,Card,North,Yes
+C01616,13,49.76,646.88,Two year,No internet,Yes,Card,North,Yes
+C01617,58,105.1,6095.8,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01618,37,57.46,2126.02,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01619,9,83.02,747.18,Month-to-month,DSL,No,Bank transfer,North,Yes
+C01620,72,95.45,6872.4,Two year,Fiber optic,No,Bank transfer,North,Yes
+C01621,20,80.46,1609.2,Two year,DSL,Yes,Card,South,No
+C01622,1,74.08,74.08,Month-to-month,DSL,Yes,Card,North,Yes
+C01623,67,72.24,4840.08,Two year,No internet,No,Electronic check,West,No
+C01624,2,70.76,141.52,Two year,Fiber optic,No,Card,North,Yes
+C01625,40,59.31,2372.4,Two year,No internet,Yes,Bank transfer,South,No
+C01626,72,62.11,4471.92,Two year,Fiber optic,No,Card,South,Yes
+C01627,42,104.55,4391.1,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C01628,43,69.61,2993.23,One year,DSL,No,Card,West,No
+C01629,28,54.71,1531.88,One year,Fiber optic,No,Bank transfer,North,No
+C01630,10,60.64,606.4,One year,No internet,Yes,Electronic check,South,No
+C01631,42,96.21,4040.82,Month-to-month,No internet,No,Bank transfer,East,No
+C01632,65,86.86,5645.9,One year,No internet,No,Bank transfer,South,No
+C01633,7,84.33,590.31,Two year,No internet,No,Bank transfer,South,No
+C01634,64,66.33,4245.12,Month-to-month,DSL,Yes,Bank transfer,North,No
+C01635,30,84.61,2538.3,Two year,Fiber optic,Yes,Card,South,Yes
+C01636,39,57.84,2255.76,Month-to-month,No internet,No,Bank transfer,North,No
+C01637,12,66.29,795.48,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01638,45,93.34,4200.3,Month-to-month,DSL,No,Electronic check,South,No
+C01639,14,91.23,1277.22,One year,DSL,No,Bank transfer,South,No
+C01640,20,50.4,1008.0,One year,DSL,No,Electronic check,North,No
+C01641,52,53.18,2765.36,Month-to-month,Fiber optic,Yes,Card,West,No
+C01642,4,74.39,297.56,One year,Fiber optic,No,Bank transfer,North,Yes
+C01643,33,109.97,3629.01,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C01644,43,29.86,1283.98,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C01645,10,78.12,781.2,Two year,Fiber optic,Yes,Bank transfer,West,No
+C01646,22,41.73,918.06,One year,Fiber optic,No,Electronic check,South,No
+C01647,25,58.04,1451.0,One year,Fiber optic,No,Card,South,No
+C01648,48,63.98,3071.04,One year,DSL,No,Electronic check,West,No
+C01649,71,62.75,4455.25,Two year,Fiber optic,Yes,Electronic check,North,No
+C01650,61,60.26,3675.86,Month-to-month,DSL,No,Bank transfer,North,No
+C01651,14,72.16,1010.24,Month-to-month,Fiber optic,Yes,Card,North,No
+C01652,2,60.22,120.44,Month-to-month,DSL,Yes,Bank transfer,East,Yes
+C01653,4,39.83,159.32,One year,Fiber optic,No,Electronic check,West,No
+C01654,43,89.16,3833.88,One year,DSL,No,Bank transfer,East,Yes
+C01655,12,88.56,1062.72,One year,DSL,No,Card,West,No
+C01656,17,90.55,1539.35,Month-to-month,DSL,No,Bank transfer,West,No
+C01657,62,38.1,2362.2,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01658,63,78.58,4950.54,One year,DSL,Yes,Card,North,Yes
+C01659,61,86.87,5299.07,Two year,Fiber optic,Yes,Bank transfer,North,No
+C01660,19,49.31,936.89,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01661,45,72.2,3249.0,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01662,44,69.44,3055.36,Month-to-month,DSL,Yes,Bank transfer,West,No
+C01663,14,112.53,1575.42,Month-to-month,Fiber optic,Yes,Bank transfer,East,Yes
+C01664,40,114.34,4573.6,Month-to-month,DSL,Yes,Bank transfer,West,Yes
+C01665,38,35.38,1344.44,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01666,29,126.87,3679.23,One year,Fiber optic,No,Bank transfer,West,No
+C01667,55,51.87,2852.85,Month-to-month,Fiber optic,Yes,Card,West,No
+C01668,49,93.57,4584.93,Month-to-month,Fiber optic,No,Card,North,No
+C01669,39,93.35,3640.65,Month-to-month,DSL,No,Electronic check,East,No
+C01670,53,50.09,2654.77,Two year,DSL,No,Bank transfer,West,No
+C01671,55,82.85,4556.75,Month-to-month,DSL,No,Bank transfer,South,Yes
+C01672,41,69.63,2854.83,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C01673,20,84.2,1684.0,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01674,55,77.07,4238.85,One year,No internet,Yes,Electronic check,North,No
+C01675,52,98.32,5112.64,Two year,Fiber optic,Yes,Bank transfer,East,No
+C01676,71,73.66,5229.86,Month-to-month,Fiber optic,Yes,Card,North,No
+C01677,11,68.31,751.41,Month-to-month,No internet,Yes,Electronic check,South,No
+C01678,31,96.11,2979.41,Month-to-month,Fiber optic,Yes,Card,West,Yes
+C01679,67,84.77,5679.59,One year,Fiber optic,Yes,Card,North,No
+C01680,38,88.1,3347.8,Two year,Fiber optic,No,Card,North,Yes
+C01681,68,57.38,3901.84,Month-to-month,DSL,Yes,Bank transfer,West,No
+C01682,1,49.0,49.0,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C01683,3,59.51,178.53,One year,DSL,No,Card,South,Yes
+C01684,58,58.34,3383.72,One year,Fiber optic,Yes,Card,South,No
+C01685,26,89.3,2321.8,Month-to-month,Fiber optic,No,Card,West,No
+C01686,38,93.47,3551.86,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01687,31,68.59,2126.29,Month-to-month,DSL,No,Card,West,No
+C01688,30,103.48,3104.4,One year,Fiber optic,Yes,Bank transfer,North,No
+C01689,68,102.11,6943.48,One year,DSL,No,Bank transfer,East,No
+C01690,7,77.35,541.45,One year,Fiber optic,No,Electronic check,East,No
+C01691,56,53.92,3019.52,Two year,Fiber optic,Yes,Electronic check,North,No
+C01692,65,106.66,6932.9,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C01693,48,70.66,3391.68,Month-to-month,DSL,Yes,Bank transfer,North,No
+C01694,29,74.78,2168.62,Month-to-month,Fiber optic,No,Card,West,No
+C01695,12,64.53,774.36,Two year,DSL,Yes,Bank transfer,East,Yes
+C01696,50,52.42,2621.0,One year,No internet,Yes,Bank transfer,North,No
+C01697,34,39.69,1349.46,Month-to-month,DSL,No,Card,East,No
+C01698,11,85.92,945.12,Month-to-month,DSL,No,Electronic check,North,No
+C01699,26,54.77,1424.02,One year,DSL,Yes,Card,West,No
+C01700,70,139.31,9751.7,One year,DSL,Yes,Card,North,No
+C01701,20,48.11,962.2,One year,Fiber optic,No,Electronic check,East,Yes
+C01702,13,44.34,576.42,Month-to-month,DSL,No,Electronic check,North,No
+C01703,50,83.22,4161.0,Two year,No internet,No,Bank transfer,North,No
+C01704,15,105.64,1584.6,One year,Fiber optic,No,Bank transfer,West,No
+C01705,67,73.42,4919.14,One year,No internet,Yes,Electronic check,South,No
+C01706,62,84.59,5244.58,One year,DSL,Yes,Card,North,No
+C01707,71,31.44,2232.24,Two year,Fiber optic,Yes,Bank transfer,East,No
+C01708,66,57.09,3767.94,Two year,No internet,Yes,Card,North,No
+C01709,18,48.38,870.84,One year,Fiber optic,No,Bank transfer,East,Yes
+C01710,16,30.31,484.96,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01711,25,74.57,1864.25,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C01712,34,22.66,770.44,One year,DSL,No,Electronic check,North,No
+C01713,64,42.91,2746.24,One year,Fiber optic,Yes,Bank transfer,North,No
+C01714,53,60.18,3189.54,Month-to-month,No internet,No,Electronic check,North,No
+C01715,47,53.71,2524.37,Month-to-month,Fiber optic,Yes,Card,East,No
+C01716,64,80.72,5166.08,Two year,Fiber optic,No,Card,East,No
+C01717,47,78.72,3699.84,Two year,DSL,Yes,Card,East,No
+C01718,28,91.66,2566.48,Two year,Fiber optic,No,Electronic check,South,No
+C01719,30,88.55,2656.5,Month-to-month,DSL,No,Bank transfer,North,No
+C01720,38,97.1,3689.8,One year,Fiber optic,No,Card,West,No
+C01721,7,71.96,503.72,Two year,No internet,No,Card,East,No
+C01722,54,78.68,4248.72,Month-to-month,DSL,Yes,Bank transfer,East,No
+C01723,47,83.25,3912.75,Month-to-month,Fiber optic,No,Card,North,No
+C01724,53,75.12,3981.36,Two year,Fiber optic,Yes,Electronic check,South,No
+C01725,39,63.26,2467.14,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01726,57,64.69,3687.33,One year,No internet,Yes,Electronic check,East,No
+C01727,69,54.01,3726.69,One year,DSL,Yes,Card,West,No
+C01728,42,81.28,3413.76,One year,Fiber optic,No,Bank transfer,West,No
+C01729,32,69.93,2237.76,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C01730,8,57.41,459.28,One year,No internet,No,Bank transfer,South,No
+C01731,57,57.43,3273.51,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C01732,66,45.37,2994.42,Two year,DSL,No,Card,East,No
+C01733,51,93.53,4770.03,Month-to-month,DSL,No,Card,South,Yes
+C01734,63,73.73,4644.99,One year,Fiber optic,No,Bank transfer,South,No
+C01735,63,53.02,3340.26,One year,DSL,Yes,Card,West,No
+C01736,58,89.79,5207.82,Month-to-month,Fiber optic,Yes,Card,East,No
+C01737,37,59.67,2207.79,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C01738,8,41.06,328.48,One year,No internet,Yes,Electronic check,East,No
+C01739,1,94.47,94.47,Month-to-month,DSL,No,Bank transfer,South,Yes
+C01740,15,60.18,902.7,Month-to-month,DSL,Yes,Card,North,No
+C01741,32,63.0,2016.0,Month-to-month,DSL,Yes,Electronic check,West,No
+C01742,54,72.91,3937.14,Two year,Fiber optic,Yes,Electronic check,South,No
+C01743,33,97.14,3205.62,One year,DSL,No,Card,South,No
+C01744,2,72.44,144.88,Month-to-month,DSL,Yes,Card,North,No
+C01745,16,45.62,729.92,Two year,Fiber optic,Yes,Electronic check,West,No
+C01746,71,83.97,5961.87,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01747,72,61.33,4415.76,Month-to-month,DSL,Yes,Card,South,No
+C01748,28,113.53,3178.84,Month-to-month,DSL,No,Card,East,No
+C01749,58,71.98,4174.84,Month-to-month,Fiber optic,Yes,Card,South,No
+C01750,52,22.83,1187.16,Month-to-month,No internet,No,Bank transfer,South,No
+C01751,68,79.86,5430.48,One year,Fiber optic,No,Bank transfer,South,No
+C01752,64,114.78,7345.92,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C01753,46,106.67,4906.82,One year,Fiber optic,No,Card,West,No
+C01754,29,112.28,3256.12,Month-to-month,DSL,No,Bank transfer,West,No
+C01755,46,49.57,2280.22,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01756,23,92.07,2117.61,Month-to-month,DSL,No,Electronic check,South,Yes
+C01757,26,56.12,1459.12,One year,Fiber optic,No,Electronic check,West,No
+C01758,44,76.93,3384.92,One year,DSL,No,Card,South,No
+C01759,42,44.0,1848.0,Month-to-month,DSL,No,Card,West,No
+C01760,42,57.82,2428.44,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01761,28,57.12,1599.36,Month-to-month,No internet,Yes,Bank transfer,South,No
+C01762,30,91.77,2753.1,One year,Fiber optic,Yes,Electronic check,East,No
+C01763,1,89.62,89.62,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01764,44,78.09,3435.96,One year,DSL,No,Card,South,No
+C01765,42,42.29,1776.18,Month-to-month,DSL,Yes,Bank transfer,South,Yes
+C01766,68,65.14,4429.52,Month-to-month,Fiber optic,No,Electronic check,West,No
+C01767,37,55.59,2056.83,One year,DSL,No,Card,South,No
+C01768,34,91.13,3098.42,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01769,5,97.92,489.6,Month-to-month,DSL,No,Card,South,Yes
+C01770,15,95.24,1428.6,Two year,DSL,Yes,Electronic check,North,No
+C01771,25,55.39,1384.75,Month-to-month,No internet,Yes,Bank transfer,South,No
+C01772,28,18.0,504.0,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C01773,27,33.13,894.51,Month-to-month,DSL,No,Card,North,No
+C01774,29,103.28,2995.12,Month-to-month,DSL,No,Electronic check,North,No
+C01775,56,63.17,3537.52,One year,Fiber optic,No,Bank transfer,West,No
+C01776,10,55.48,554.8,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C01777,24,108.14,2595.36,Two year,No internet,No,Bank transfer,North,No
+C01778,12,99.83,1197.96,One year,Fiber optic,No,Bank transfer,East,No
+C01779,23,72.54,1668.42,Two year,DSL,No,Bank transfer,East,No
+C01780,50,65.55,3277.5,One year,Fiber optic,Yes,Electronic check,North,No
+C01781,4,69.09,276.36,Two year,DSL,Yes,Card,North,No
+C01782,25,77.0,1925.0,One year,Fiber optic,Yes,Card,West,No
+C01783,2,107.2,214.4,Month-to-month,No internet,No,Electronic check,East,Yes
+C01784,69,81.29,5609.01,Month-to-month,DSL,No,Electronic check,East,No
+C01785,53,87.97,4662.41,One year,Fiber optic,Yes,Bank transfer,North,No
+C01786,18,97.72,1758.96,Month-to-month,DSL,Yes,Bank transfer,North,No
+C01787,15,46.27,694.05,One year,DSL,No,Card,North,Yes
+C01788,8,88.61,708.88,Month-to-month,Fiber optic,Yes,Card,West,No
+C01789,35,65.52,2293.2,Two year,Fiber optic,No,Electronic check,West,Yes
+C01790,55,18.0,990.0,Month-to-month,DSL,Yes,Bank transfer,East,No
+C01791,43,25.18,1082.74,Two year,DSL,Yes,Card,East,No
+C01792,64,49.6,3174.4,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01793,25,83.69,2092.25,Month-to-month,No internet,Yes,Bank transfer,West,No
+C01794,21,74.5,1564.5,One year,Fiber optic,Yes,Bank transfer,East,No
+C01795,35,76.06,2662.1,One year,Fiber optic,Yes,Electronic check,East,No
+C01796,15,114.92,1723.8,One year,DSL,Yes,Electronic check,West,No
+C01797,71,44.08,3129.68,Two year,Fiber optic,Yes,Card,North,No
+C01798,14,71.4,999.6,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01799,35,78.7,2754.5,Two year,DSL,Yes,Card,North,No
+C01800,38,55.8,2120.4,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01801,5,72.62,363.1,Month-to-month,Fiber optic,Yes,Electronic check,South,Yes
+C01802,34,36.8,1251.2,Month-to-month,DSL,No,Bank transfer,South,No
+C01803,33,103.02,3399.66,Month-to-month,DSL,No,Card,East,Yes
+C01804,19,57.0,1083.0,One year,DSL,No,Electronic check,South,No
+C01805,10,116.69,1166.9,One year,DSL,No,Bank transfer,North,Yes
+C01806,4,71.29,285.16,Month-to-month,DSL,Yes,Card,North,No
+C01807,1,94.62,94.62,Two year,Fiber optic,No,Bank transfer,East,No
+C01808,35,70.83,2479.05,Month-to-month,DSL,Yes,Bank transfer,East,No
+C01809,7,71.32,499.24,Month-to-month,Fiber optic,No,Card,West,Yes
+C01810,70,59.15,4140.5,One year,Fiber optic,No,Electronic check,West,No
+C01811,18,74.62,1343.16,Month-to-month,DSL,Yes,Electronic check,North,No
+C01812,47,79.0,3713.0,Month-to-month,DSL,No,Card,East,Yes
+C01813,49,54.75,2682.75,One year,DSL,No,Electronic check,North,No
+C01814,36,69.25,2493.0,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C01815,64,58.58,3749.12,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C01816,8,122.59,980.72,One year,DSL,Yes,Electronic check,South,No
+C01817,17,70.03,1190.51,Month-to-month,DSL,Yes,Bank transfer,West,Yes
+C01818,19,106.0,2014.0,One year,Fiber optic,No,Electronic check,North,No
+C01819,10,67.7,677.0,One year,Fiber optic,No,Electronic check,East,Yes
+C01820,22,77.7,1709.4,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01821,23,42.93,987.39,Month-to-month,DSL,No,Bank transfer,West,No
+C01822,56,62.16,3480.96,Month-to-month,DSL,Yes,Electronic check,East,No
+C01823,22,76.63,1685.86,One year,Fiber optic,No,Electronic check,West,No
+C01824,64,106.89,6840.96,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01825,56,76.88,4305.28,Two year,Fiber optic,No,Card,West,No
+C01826,65,102.44,6658.6,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01827,8,86.1,688.8,One year,DSL,Yes,Bank transfer,West,No
+C01828,71,107.8,7653.8,Month-to-month,Fiber optic,Yes,Bank transfer,South,Yes
+C01829,45,70.7,3181.5,Month-to-month,DSL,No,Bank transfer,West,Yes
+C01830,71,124.58,8845.18,Month-to-month,DSL,No,Electronic check,East,No
+C01831,26,61.32,1594.32,One year,No internet,Yes,Bank transfer,North,No
+C01832,69,55.14,3804.66,Two year,No internet,No,Electronic check,West,No
+C01833,43,45.38,1951.34,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01834,6,123.28,739.68,Month-to-month,Fiber optic,No,Card,East,Yes
+C01835,30,90.03,2700.9,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C01836,10,64.65,646.5,Month-to-month,DSL,No,Bank transfer,West,Yes
+C01837,68,99.48,6764.64,Two year,Fiber optic,Yes,Electronic check,East,No
+C01838,22,87.13,1916.86,Two year,Fiber optic,Yes,Bank transfer,West,No
+C01839,17,115.25,1959.25,Two year,Fiber optic,No,Bank transfer,East,No
+C01840,40,37.95,1518.0,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01841,31,66.16,2050.96,Month-to-month,DSL,No,Card,West,Yes
+C01842,7,61.82,432.74,One year,DSL,Yes,Bank transfer,South,No
+C01843,59,28.58,1686.22,Month-to-month,DSL,Yes,Electronic check,East,No
+C01844,61,95.33,5815.13,One year,No internet,No,Electronic check,South,No
+C01845,54,66.05,3566.7,Month-to-month,Fiber optic,No,Card,North,No
+C01846,45,88.27,3972.15,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C01847,29,123.91,3593.39,Two year,Fiber optic,Yes,Card,South,No
+C01848,40,64.23,2569.2,Month-to-month,DSL,No,Card,North,No
+C01849,38,62.73,2383.74,Two year,DSL,No,Electronic check,West,No
+C01850,12,74.61,895.32,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01851,6,93.72,562.32,Month-to-month,No internet,No,Bank transfer,East,No
+C01852,19,59.53,1131.07,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01853,33,58.12,1917.96,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C01854,12,95.26,1143.12,Month-to-month,DSL,No,Card,East,No
+C01855,8,80.33,642.64,Month-to-month,No internet,No,Card,South,No
+C01856,62,27.02,1675.24,One year,DSL,No,Bank transfer,South,No
+C01857,27,45.04,1216.08,Two year,No internet,No,Electronic check,West,No
+C01858,43,105.03,4516.29,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01859,38,80.84,3071.92,Month-to-month,DSL,No,Electronic check,East,Yes
+C01860,53,55.23,2927.19,Month-to-month,DSL,Yes,Electronic check,North,Yes
+C01861,54,68.25,3685.5,One year,DSL,No,Electronic check,North,No
+C01862,22,72.29,1590.38,One year,Fiber optic,Yes,Bank transfer,South,No
+C01863,62,88.19,5467.78,Month-to-month,No internet,Yes,Bank transfer,East,No
+C01864,27,42.12,1137.24,Month-to-month,Fiber optic,No,Card,West,Yes
+C01865,61,53.5,3263.5,Month-to-month,Fiber optic,No,Card,West,No
+C01866,30,78.01,2340.3,Month-to-month,No internet,No,Bank transfer,South,No
+C01867,8,69.8,558.4,Month-to-month,No internet,No,Electronic check,North,Yes
+C01868,55,84.58,4651.9,Two year,No internet,No,Electronic check,South,No
+C01869,3,44.95,134.85,Month-to-month,No internet,Yes,Bank transfer,North,No
+C01870,56,79.86,4472.16,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C01871,4,96.01,384.04,Month-to-month,No internet,No,Electronic check,North,Yes
+C01872,15,82.71,1240.65,One year,Fiber optic,No,Card,West,No
+C01873,44,75.06,3302.64,Month-to-month,DSL,No,Card,East,No
+C01874,68,69.89,4752.52,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C01875,30,53.63,1608.9,Month-to-month,DSL,Yes,Bank transfer,East,Yes
+C01876,9,70.42,633.78,One year,DSL,No,Card,East,No
+C01877,17,99.71,1695.07,Month-to-month,DSL,Yes,Card,North,Yes
+C01878,65,69.38,4509.7,Two year,Fiber optic,Yes,Card,North,No
+C01879,53,52.42,2778.26,Month-to-month,Fiber optic,Yes,Card,South,No
+C01880,8,61.17,489.36,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01881,28,76.42,2139.76,Two year,Fiber optic,Yes,Electronic check,East,No
+C01882,20,63.78,1275.6,One year,DSL,No,Electronic check,East,No
+C01883,13,82.68,1074.84,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01884,61,83.5,5093.5,Two year,DSL,No,Electronic check,North,Yes
+C01885,45,91.56,4120.2,Month-to-month,Fiber optic,No,Card,East,Yes
+C01886,13,103.32,1343.16,Month-to-month,Fiber optic,Yes,Card,South,No
+C01887,47,93.91,4413.77,Two year,DSL,Yes,Card,South,No
+C01888,30,51.45,1543.5,One year,Fiber optic,No,Electronic check,South,No
+C01889,5,52.12,260.6,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C01890,33,70.33,2320.89,One year,Fiber optic,No,Electronic check,West,No
+C01891,14,62.07,868.98,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C01892,18,46.96,845.28,Month-to-month,DSL,No,Electronic check,East,No
+C01893,64,62.28,3985.92,Two year,Fiber optic,No,Bank transfer,South,No
+C01894,52,61.56,3201.12,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C01895,10,57.22,572.2,One year,DSL,Yes,Card,South,No
+C01896,62,65.05,4033.1,One year,DSL,No,Electronic check,West,No
+C01897,42,97.93,4113.06,One year,DSL,No,Bank transfer,North,No
+C01898,63,76.38,4811.94,Month-to-month,Fiber optic,No,Card,West,Yes
+C01899,54,126.38,6824.52,Two year,No internet,No,Card,South,No
+C01900,25,75.75,1893.75,One year,Fiber optic,No,Card,South,No
+C01901,39,65.62,2559.18,One year,Fiber optic,Yes,Card,West,No
+C01902,39,72.09,2811.51,Month-to-month,No internet,No,Electronic check,West,No
+C01903,52,77.64,4037.28,Month-to-month,DSL,Yes,Card,West,No
+C01904,18,81.58,1468.44,Month-to-month,DSL,No,Bank transfer,South,Yes
+C01905,24,117.69,2824.56,Month-to-month,No internet,No,Bank transfer,East,No
+C01906,18,53.4,961.2,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C01907,22,90.9,1999.8,One year,DSL,No,Bank transfer,North,No
+C01908,12,76.57,918.84,Two year,DSL,No,Electronic check,South,No
+C01909,3,37.44,112.32,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C01910,68,88.96,6049.28,Month-to-month,Fiber optic,No,Electronic check,North,No
+C01911,6,99.89,599.34,One year,Fiber optic,No,Bank transfer,East,No
+C01912,64,53.14,3400.96,Month-to-month,No internet,No,Electronic check,East,No
+C01913,1,71.8,71.8,Two year,Fiber optic,No,Card,South,No
+C01914,56,34.04,1906.24,Month-to-month,Fiber optic,No,Electronic check,East,No
+C01915,24,44.31,1063.44,Month-to-month,DSL,Yes,Card,West,No
+C01916,38,95.06,3612.28,Month-to-month,DSL,No,Card,West,No
+C01917,21,61.74,1296.54,Two year,Fiber optic,Yes,Electronic check,East,No
+C01918,36,47.61,1713.96,Month-to-month,DSL,Yes,Electronic check,North,Yes
+C01919,33,77.05,2542.65,One year,DSL,No,Card,East,Yes
+C01920,39,60.51,2359.89,Month-to-month,DSL,No,Electronic check,North,No
+C01921,29,61.64,1787.56,Month-to-month,Fiber optic,No,Card,North,No
+C01922,39,88.27,3442.53,Two year,Fiber optic,No,Card,South,No
+C01923,60,46.44,2786.4,Month-to-month,DSL,Yes,Electronic check,South,No
+C01924,32,52.08,1666.56,Month-to-month,Fiber optic,Yes,Card,North,No
+C01925,27,75.39,2035.53,Month-to-month,DSL,Yes,Card,North,No
+C01926,10,93.33,933.3,Two year,Fiber optic,Yes,Electronic check,West,Yes
+C01927,26,99.24,2580.24,Month-to-month,DSL,No,Bank transfer,East,No
+C01928,10,57.37,573.7,Month-to-month,No internet,No,Bank transfer,East,Yes
+C01929,14,92.62,1296.68,Two year,DSL,No,Electronic check,North,No
+C01930,69,54.75,3777.75,One year,No internet,Yes,Card,West,Yes
+C01931,7,112.18,785.26,Two year,No internet,No,Electronic check,South,No
+C01932,35,47.06,1647.1,One year,Fiber optic,Yes,Card,East,No
+C01933,61,101.23,6175.03,One year,Fiber optic,No,Bank transfer,South,Yes
+C01934,69,57.56,3971.64,Month-to-month,No internet,No,Card,North,No
+C01935,11,116.29,1279.19,Month-to-month,No internet,Yes,Card,South,No
+C01936,12,85.01,1020.12,One year,No internet,No,Card,North,No
+C01937,27,49.65,1340.55,One year,DSL,No,Bank transfer,West,No
+C01938,40,60.51,2420.4,Two year,Fiber optic,Yes,Electronic check,South,No
+C01939,70,89.19,6243.3,One year,No internet,No,Card,West,No
+C01940,15,95.16,1427.4,Month-to-month,No internet,No,Bank transfer,West,No
+C01941,12,70.44,845.28,Month-to-month,DSL,Yes,Electronic check,North,No
+C01942,19,72.98,1386.62,One year,No internet,Yes,Electronic check,South,No
+C01943,63,88.68,5586.84,Month-to-month,DSL,No,Electronic check,North,No
+C01944,3,74.9,224.7,One year,No internet,No,Card,North,Yes
+C01945,28,43.54,1219.12,One year,Fiber optic,No,Bank transfer,West,No
+C01946,9,54.11,486.99,Month-to-month,No internet,No,Bank transfer,East,Yes
+C01947,12,77.17,926.04,One year,Fiber optic,No,Bank transfer,South,No
+C01948,67,98.74,6615.58,One year,Fiber optic,No,Card,North,No
+C01949,1,107.55,107.55,Two year,Fiber optic,Yes,Card,East,No
+C01950,24,89.15,2139.6,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C01951,66,78.32,5169.12,One year,Fiber optic,No,Card,North,No
+C01952,44,88.47,3892.68,Month-to-month,No internet,No,Electronic check,North,No
+C01953,6,57.33,343.98,Month-to-month,DSL,No,Card,South,No
+C01954,34,68.63,2333.42,Month-to-month,No internet,Yes,Bank transfer,East,No
+C01955,70,53.87,3770.9,Two year,Fiber optic,No,Bank transfer,West,Yes
+C01956,29,44.53,1291.37,Two year,Fiber optic,No,Electronic check,South,No
+C01957,39,79.34,3094.26,Month-to-month,DSL,Yes,Electronic check,North,No
+C01958,39,76.08,2967.12,One year,DSL,Yes,Card,West,No
+C01959,48,87.13,4182.24,Month-to-month,DSL,No,Electronic check,South,No
+C01960,14,84.01,1176.14,One year,DSL,No,Card,East,No
+C01961,61,77.34,4717.74,Month-to-month,DSL,No,Electronic check,North,No
+C01962,72,84.25,6066.0,One year,DSL,Yes,Electronic check,North,No
+C01963,11,71.06,781.66,Month-to-month,No internet,No,Card,North,No
+C01964,59,81.08,4783.72,One year,DSL,Yes,Bank transfer,West,No
+C01965,59,56.02,3305.18,Month-to-month,DSL,Yes,Electronic check,North,Yes
+C01966,54,80.13,4327.02,One year,Fiber optic,No,Electronic check,West,No
+C01967,27,86.71,2341.17,One year,Fiber optic,Yes,Bank transfer,West,No
+C01968,34,57.27,1947.18,Month-to-month,Fiber optic,No,Card,East,No
+C01969,61,73.14,4461.54,Month-to-month,DSL,No,Bank transfer,West,No
+C01970,12,58.28,699.36,Two year,DSL,Yes,Electronic check,West,No
+C01971,60,60.42,3625.2,One year,Fiber optic,Yes,Bank transfer,East,No
+C01972,67,47.25,3165.75,Month-to-month,DSL,No,Card,West,No
+C01973,50,99.85,4992.5,Month-to-month,Fiber optic,Yes,Card,East,Yes
+C01974,25,95.45,2386.25,Month-to-month,Fiber optic,Yes,Card,North,Yes
+C01975,41,83.82,3436.62,One year,No internet,No,Bank transfer,North,Yes
+C01976,4,115.39,461.56,One year,Fiber optic,Yes,Bank transfer,South,No
+C01977,68,67.84,4613.12,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C01978,25,138.7,3467.5,One year,DSL,No,Electronic check,South,No
+C01979,5,66.99,334.95,One year,Fiber optic,Yes,Bank transfer,North,No
+C01980,58,77.61,4501.38,One year,DSL,No,Bank transfer,East,No
+C01981,48,63.25,3036.0,Month-to-month,No internet,No,Bank transfer,South,No
+C01982,45,80.19,3608.55,Month-to-month,DSL,No,Bank transfer,West,Yes
+C01983,4,90.38,361.52,Month-to-month,DSL,Yes,Electronic check,West,Yes
+C01984,55,69.49,3821.95,Month-to-month,Fiber optic,No,Card,East,No
+C01985,46,111.09,5110.14,Month-to-month,DSL,Yes,Bank transfer,West,Yes
+C01986,58,77.26,4481.08,Month-to-month,Fiber optic,No,Card,South,Yes
+C01987,60,77.95,4677.0,Month-to-month,Fiber optic,Yes,Card,West,No
+C01988,16,52.0,832.0,One year,No internet,No,Card,West,No
+C01989,16,81.21,1299.36,Month-to-month,Fiber optic,Yes,Bank transfer,North,No
+C01990,67,69.05,4626.35,One year,DSL,No,Electronic check,East,No
+C01991,39,58.62,2286.18,Month-to-month,Fiber optic,No,Electronic check,South,No
+C01992,32,54.92,1757.44,One year,DSL,No,Card,South,No
+C01993,21,130.78,2746.38,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C01994,47,66.2,3111.4,One year,Fiber optic,No,Card,West,No
+C01995,55,39.95,2197.25,One year,DSL,No,Card,West,No
+C01996,1,56.64,56.64,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C01997,40,70.87,2834.8,One year,No internet,No,Electronic check,South,No
+C01998,72,84.03,6050.16,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C01999,21,84.21,1768.41,One year,DSL,No,Card,East,No
+C02000,21,86.89,1824.69,Month-to-month,No internet,Yes,Bank transfer,South,No
+C02001,64,57.81,3699.84,Month-to-month,DSL,Yes,Card,South,Yes
+C02002,5,79.49,397.45,Month-to-month,DSL,Yes,Card,West,No
+C02003,29,52.73,1529.17,Two year,Fiber optic,No,Card,South,No
+C02004,33,58.37,1926.21,Month-to-month,DSL,No,Bank transfer,South,No
+C02005,58,51.81,3004.98,One year,No internet,No,Card,South,No
+C02006,10,45.86,458.6,Month-to-month,DSL,Yes,Electronic check,South,Yes
+C02007,32,95.41,3053.12,Month-to-month,No internet,Yes,Card,East,No
+C02008,11,87.15,958.65,Month-to-month,DSL,No,Card,East,No
+C02009,57,93.49,5328.93,Two year,DSL,No,Electronic check,North,Yes
+C02010,46,72.86,3351.56,One year,Fiber optic,Yes,Electronic check,West,Yes
+C02011,36,89.09,3207.24,Month-to-month,DSL,No,Bank transfer,South,No
+C02012,29,33.25,964.25,One year,No internet,No,Card,North,No
+C02013,12,90.99,1091.88,Month-to-month,DSL,No,Card,East,No
+C02014,67,75.9,5085.3,Month-to-month,Fiber optic,No,Electronic check,North,No
+C02015,47,85.8,4032.6,Month-to-month,DSL,Yes,Electronic check,West,No
+C02016,23,80.36,1848.28,Month-to-month,DSL,No,Electronic check,West,Yes
+C02017,30,50.28,1508.4,Month-to-month,No internet,Yes,Electronic check,East,No
+C02018,53,39.04,2069.12,One year,Fiber optic,No,Card,West,No
+C02019,52,56.33,2929.16,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C02020,34,84.43,2870.62,Two year,Fiber optic,Yes,Bank transfer,South,No
+C02021,22,87.18,1917.96,One year,Fiber optic,No,Electronic check,East,No
+C02022,48,41.91,2011.68,Two year,No internet,Yes,Bank transfer,South,No
+C02023,48,50.42,2420.16,One year,Fiber optic,Yes,Electronic check,West,No
+C02024,44,56.09,2467.96,Two year,DSL,No,Electronic check,South,Yes
+C02025,6,64.14,384.84,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C02026,35,42.03,1471.05,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C02027,45,40.71,1831.95,Month-to-month,No internet,No,Card,North,No
+C02028,69,53.92,3720.48,Two year,DSL,Yes,Bank transfer,East,No
+C02029,38,73.9,2808.2,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C02030,25,46.03,1150.75,One year,Fiber optic,No,Card,West,No
+C02031,41,69.45,2847.45,One year,No internet,Yes,Electronic check,North,No
+C02032,13,95.29,1238.77,Month-to-month,No internet,No,Card,North,Yes
+C02033,7,43.36,303.52,Two year,Fiber optic,No,Bank transfer,North,Yes
+C02034,49,67.46,3305.54,Month-to-month,DSL,Yes,Electronic check,West,No
+C02035,72,94.54,6806.88,Month-to-month,Fiber optic,No,Electronic check,South,No
+C02036,61,62.8,3830.8,One year,DSL,No,Bank transfer,North,No
+C02037,43,59.38,2553.34,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C02038,3,97.6,292.8,Month-to-month,DSL,No,Electronic check,West,No
+C02039,72,65.26,4698.72,Month-to-month,No internet,Yes,Card,North,No
+C02040,33,96.3,3177.9,Month-to-month,Fiber optic,Yes,Electronic check,North,Yes
+C02041,21,81.44,1710.24,One year,Fiber optic,No,Bank transfer,North,No
+C02042,65,64.46,4189.9,Two year,Fiber optic,No,Bank transfer,North,No
+C02043,54,82.55,4457.7,Month-to-month,Fiber optic,Yes,Card,North,No
+C02044,54,79.05,4268.7,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C02045,20,94.46,1889.2,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C02046,72,59.94,4315.68,Two year,No internet,No,Electronic check,North,Yes
+C02047,33,72.91,2406.03,One year,Fiber optic,No,Electronic check,East,No
+C02048,39,70.65,2755.35,Month-to-month,No internet,No,Electronic check,South,No
+C02049,55,87.49,4811.95,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C02050,48,49.45,2373.6,Two year,DSL,No,Electronic check,East,No
+C02051,13,94.37,1226.81,Two year,Fiber optic,No,Card,East,No
+C02052,22,82.26,1809.72,Month-to-month,No internet,No,Electronic check,West,No
+C02053,27,43.03,1161.81,Two year,Fiber optic,Yes,Card,North,No
+C02054,69,98.58,6802.02,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C02055,52,121.15,6299.8,Month-to-month,DSL,Yes,Electronic check,South,No
+C02056,27,94.04,2539.08,One year,DSL,No,Electronic check,East,No
+C02057,53,103.39,5479.67,Month-to-month,DSL,No,Electronic check,North,Yes
+C02058,54,73.88,3989.52,Month-to-month,Fiber optic,No,Electronic check,South,No
+C02059,29,35.45,1028.05,Two year,Fiber optic,No,Bank transfer,West,No
+C02060,30,31.43,942.9,Two year,DSL,Yes,Card,West,No
+C02061,65,77.61,5044.65,Month-to-month,DSL,Yes,Electronic check,South,No
+C02062,41,58.98,2418.18,One year,DSL,No,Bank transfer,North,Yes
+C02063,11,51.88,570.68,One year,Fiber optic,No,Electronic check,East,No
+C02064,52,70.62,3672.24,One year,Fiber optic,No,Bank transfer,South,No
+C02065,43,85.54,3678.22,Two year,No internet,Yes,Electronic check,South,No
+C02066,37,40.04,1481.48,One year,DSL,No,Bank transfer,North,No
+C02067,53,62.12,3292.36,Month-to-month,Fiber optic,No,Card,South,Yes
+C02068,66,105.22,6944.52,Month-to-month,No internet,Yes,Card,North,No
+C02069,24,48.34,1160.16,Two year,DSL,Yes,Electronic check,North,No
+C02070,31,91.13,2825.03,Two year,Fiber optic,No,Electronic check,East,No
+C02071,14,61.34,858.76,Month-to-month,Fiber optic,No,Card,West,No
+C02072,47,84.01,3948.47,Month-to-month,DSL,No,Electronic check,North,No
+C02073,29,96.14,2788.06,One year,Fiber optic,No,Electronic check,North,No
+C02074,25,88.31,2207.75,Month-to-month,DSL,No,Bank transfer,North,No
+C02075,51,92.0,4692.0,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C02076,30,46.66,1399.8,Two year,Fiber optic,No,Card,West,No
+C02077,34,96.5,3281.0,One year,No internet,No,Bank transfer,South,No
+C02078,32,53.24,1703.68,Two year,Fiber optic,No,Bank transfer,North,Yes
+C02079,19,77.71,1476.49,One year,Fiber optic,No,Bank transfer,North,No
+C02080,10,77.68,776.8,Month-to-month,DSL,No,Card,East,Yes
+C02081,60,82.67,4960.2,Two year,DSL,Yes,Bank transfer,South,Yes
+C02082,7,79.41,555.87,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C02083,24,53.44,1282.56,Month-to-month,DSL,No,Card,North,No
+C02084,49,42.3,2072.7,Two year,No internet,Yes,Bank transfer,West,No
+C02085,10,91.19,911.9,One year,DSL,Yes,Bank transfer,South,No
+C02086,48,76.09,3652.32,Two year,DSL,No,Electronic check,East,No
+C02087,53,97.29,5156.37,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C02088,48,71.02,3408.96,Two year,Fiber optic,Yes,Bank transfer,North,No
+C02089,22,41.09,903.98,One year,DSL,No,Bank transfer,North,No
+C02090,2,93.25,186.5,One year,Fiber optic,No,Bank transfer,West,No
+C02091,64,63.85,4086.4,Two year,DSL,No,Card,West,No
+C02092,24,79.52,1908.48,Month-to-month,Fiber optic,No,Electronic check,South,No
+C02093,58,57.76,3350.08,One year,Fiber optic,No,Bank transfer,North,No
+C02094,15,108.17,1622.55,One year,Fiber optic,No,Bank transfer,South,No
+C02095,12,52.72,632.64,One year,Fiber optic,Yes,Card,West,No
+C02096,57,64.58,3681.06,Two year,Fiber optic,No,Electronic check,East,No
+C02097,68,74.36,5056.48,One year,DSL,Yes,Bank transfer,North,No
+C02098,62,47.97,2974.14,Month-to-month,DSL,No,Card,East,No
+C02099,55,79.27,4359.85,Month-to-month,Fiber optic,No,Card,North,Yes
+C02100,18,107.46,1934.28,Two year,Fiber optic,No,Bank transfer,South,No
+C02101,66,61.21,4039.86,Two year,DSL,No,Electronic check,South,No
+C02102,49,80.69,3953.81,Two year,Fiber optic,No,Card,South,No
+C02103,13,18.0,234.0,Month-to-month,DSL,No,Card,East,No
+C02104,10,71.14,711.4,Month-to-month,DSL,Yes,Bank transfer,North,Yes
+C02105,63,65.11,4101.93,One year,DSL,No,Bank transfer,West,No
+C02106,20,53.99,1079.8,One year,No internet,Yes,Electronic check,East,No
+C02107,56,95.79,5364.24,Month-to-month,DSL,No,Electronic check,South,No
+C02108,10,64.82,648.2,One year,No internet,No,Bank transfer,West,No
+C02109,21,68.1,1430.1,Month-to-month,No internet,No,Bank transfer,South,Yes
+C02110,21,63.7,1337.7,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C02111,21,29.83,626.43,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C02112,49,47.1,2307.9,Month-to-month,Fiber optic,No,Card,West,No
+C02113,66,93.14,6147.24,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C02114,66,25.58,1688.28,Two year,DSL,No,Electronic check,North,No
+C02115,54,55.14,2977.56,One year,Fiber optic,No,Bank transfer,West,No
+C02116,15,63.21,948.15,Two year,Fiber optic,Yes,Bank transfer,West,No
+C02117,70,110.36,7725.2,Month-to-month,Fiber optic,No,Electronic check,South,No
+C02118,40,88.91,3556.4,Month-to-month,DSL,No,Card,West,No
+C02119,40,59.74,2389.6,Month-to-month,DSL,Yes,Card,East,No
+C02120,51,100.7,5135.7,One year,No internet,No,Electronic check,East,No
+C02121,56,55.71,3119.76,Month-to-month,Fiber optic,Yes,Electronic check,North,Yes
+C02122,69,94.2,6499.8,One year,Fiber optic,No,Bank transfer,North,No
+C02123,42,42.1,1768.2,One year,No internet,No,Electronic check,East,Yes
+C02124,44,95.61,4206.84,Two year,DSL,No,Bank transfer,South,No
+C02125,54,63.07,3405.78,Month-to-month,DSL,No,Electronic check,West,No
+C02126,19,49.37,938.03,Month-to-month,DSL,No,Card,North,No
+C02127,23,67.22,1546.06,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C02128,46,78.1,3592.6,Month-to-month,No internet,No,Card,East,Yes
+C02129,5,61.12,305.6,One year,DSL,No,Card,West,No
+C02130,24,84.19,2020.56,Month-to-month,DSL,No,Electronic check,West,No
+C02131,52,59.17,3076.84,One year,DSL,Yes,Card,West,No
+C02132,71,85.65,6081.15,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C02133,38,81.73,3105.74,Two year,Fiber optic,No,Electronic check,East,No
+C02134,29,70.66,2049.14,Two year,DSL,No,Electronic check,North,Yes
+C02135,32,62.29,1993.28,Month-to-month,DSL,No,Bank transfer,South,No
+C02136,50,75.33,3766.5,Two year,Fiber optic,No,Card,South,No
+C02137,40,84.11,3364.4,Month-to-month,Fiber optic,No,Card,South,No
+C02138,2,117.36,234.72,One year,No internet,No,Bank transfer,East,No
+C02139,39,92.67,3614.13,Two year,Fiber optic,No,Bank transfer,North,No
+C02140,29,93.47,2710.63,One year,Fiber optic,No,Electronic check,East,Yes
+C02141,51,139.95,7137.45,One year,DSL,Yes,Electronic check,South,No
+C02142,64,83.35,5334.4,Month-to-month,DSL,No,Bank transfer,North,Yes
+C02143,70,82.66,5786.2,One year,DSL,Yes,Bank transfer,East,No
+C02144,44,87.49,3849.56,One year,No internet,No,Bank transfer,West,No
+C02145,27,49.8,1344.6,Month-to-month,Fiber optic,No,Card,East,No
+C02146,32,62.23,1991.36,Month-to-month,No internet,No,Bank transfer,North,Yes
+C02147,13,60.86,791.18,One year,No internet,No,Electronic check,East,No
+C02148,68,86.25,5865.0,One year,DSL,No,Electronic check,East,No
+C02149,62,68.17,4226.54,Month-to-month,DSL,Yes,Electronic check,East,No
+C02150,62,75.04,4652.48,Two year,Fiber optic,No,Electronic check,South,No
+C02151,24,95.92,2302.08,One year,Fiber optic,Yes,Bank transfer,North,No
+C02152,24,90.99,2183.76,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C02153,62,68.44,4243.28,Month-to-month,Fiber optic,No,Electronic check,South,No
+C02154,40,57.26,2290.4,One year,No internet,No,Bank transfer,East,No
+C02155,51,96.98,4945.98,One year,Fiber optic,No,Electronic check,East,No
+C02156,36,89.03,3205.08,One year,DSL,No,Bank transfer,East,No
+C02157,32,36.66,1173.12,Month-to-month,Fiber optic,No,Card,South,No
+C02158,46,65.11,2995.06,One year,Fiber optic,Yes,Card,South,No
+C02159,59,75.64,4462.76,One year,Fiber optic,Yes,Card,North,No
+C02160,25,89.13,2228.25,Two year,Fiber optic,No,Card,West,No
+C02161,59,92.02,5429.18,Month-to-month,DSL,No,Electronic check,South,No
+C02162,18,78.25,1408.5,One year,No internet,No,Electronic check,East,No
+C02163,30,84.88,2546.4,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C02164,66,73.41,4845.06,Month-to-month,No internet,Yes,Card,South,No
+C02165,69,57.18,3945.42,One year,DSL,No,Bank transfer,North,No
+C02166,67,66.25,4438.75,One year,DSL,Yes,Card,West,No
+C02167,23,72.42,1665.66,Month-to-month,Fiber optic,No,Card,North,Yes
+C02168,61,71.24,4345.64,One year,Fiber optic,Yes,Bank transfer,West,No
+C02169,68,30.52,2075.36,Month-to-month,No internet,Yes,Electronic check,North,No
+C02170,71,63.26,4491.46,Month-to-month,DSL,No,Card,North,No
+C02171,2,73.24,146.48,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C02172,54,65.81,3553.74,Month-to-month,DSL,No,Card,West,Yes
+C02173,72,66.57,4793.04,One year,Fiber optic,No,Electronic check,West,No
+C02174,56,82.74,4633.44,Two year,DSL,No,Card,West,No
+C02175,17,48.26,820.42,One year,Fiber optic,No,Bank transfer,South,No
+C02176,55,36.18,1989.9,Month-to-month,No internet,No,Card,North,Yes
+C02177,8,64.34,514.72,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C02178,35,88.81,3108.35,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C02179,46,109.13,5019.98,One year,DSL,Yes,Bank transfer,East,No
+C02180,33,89.21,2943.93,Month-to-month,Fiber optic,Yes,Electronic check,North,No
+C02181,51,39.7,2024.7,Month-to-month,No internet,No,Electronic check,North,Yes
+C02182,18,66.89,1204.02,One year,DSL,No,Bank transfer,East,No
+C02183,44,77.65,3416.6,One year,Fiber optic,Yes,Electronic check,West,Yes
+C02184,47,75.91,3567.77,Month-to-month,Fiber optic,Yes,Bank transfer,West,No
+C02185,46,83.86,3857.56,Month-to-month,No internet,No,Card,East,Yes
+C02186,21,51.82,1088.22,One year,DSL,No,Bank transfer,South,No
+C02187,22,73.43,1615.46,Month-to-month,No internet,No,Electronic check,South,Yes
+C02188,19,81.25,1543.75,Month-to-month,Fiber optic,Yes,Card,East,No
+C02189,34,90.16,3065.44,Two year,No internet,No,Bank transfer,East,No
+C02190,43,54.27,2333.61,Month-to-month,DSL,No,Bank transfer,North,No
+C02191,27,64.41,1739.07,Month-to-month,DSL,No,Card,South,Yes
+C02192,30,18.0,540.0,Month-to-month,Fiber optic,Yes,Bank transfer,East,No
+C02193,21,58.33,1224.93,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C02194,16,60.46,967.36,Month-to-month,No internet,No,Bank transfer,West,No
+C02195,48,49.57,2379.36,Month-to-month,No internet,No,Electronic check,West,Yes
+C02196,59,75.64,4462.76,One year,Fiber optic,No,Bank transfer,North,No
+C02197,21,70.77,1486.17,Month-to-month,No internet,No,Bank transfer,South,No
+C02198,62,22.3,1382.6,Two year,Fiber optic,Yes,Card,East,No
+C02199,42,76.74,3223.08,Two year,Fiber optic,No,Card,West,No
+C02200,13,51.58,670.54,Month-to-month,Fiber optic,No,Electronic check,South,No
+C02201,27,82.69,2232.63,Month-to-month,Fiber optic,Yes,Electronic check,West,No
+C02202,1,43.8,43.8,One year,Fiber optic,Yes,Electronic check,East,Yes
+C02203,3,72.66,217.98,Two year,Fiber optic,No,Card,East,Yes
+C02204,25,65.77,1644.25,Two year,Fiber optic,No,Electronic check,East,No
+C02205,33,78.67,2596.11,Month-to-month,DSL,No,Card,West,Yes
+C02206,58,74.74,4334.92,Month-to-month,DSL,Yes,Card,East,No
+C02207,10,66.39,663.9,Month-to-month,DSL,Yes,Card,East,Yes
+C02208,61,38.2,2330.2,Two year,Fiber optic,Yes,Electronic check,South,No
+C02209,17,39.5,671.5,One year,DSL,No,Bank transfer,South,Yes
+C02210,10,59.15,591.5,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C02211,51,71.82,3662.82,One year,DSL,No,Electronic check,West,No
+C02212,56,58.62,3282.72,Month-to-month,DSL,No,Card,East,No
+C02213,44,85.75,3773.0,One year,Fiber optic,Yes,Card,West,No
+C02214,9,65.86,592.74,Month-to-month,Fiber optic,No,Electronic check,East,No
+C02215,9,50.77,456.93,One year,DSL,No,Bank transfer,South,No
+C02216,29,65.88,1910.52,One year,No internet,No,Electronic check,East,No
+C02217,33,76.97,2540.01,One year,DSL,Yes,Bank transfer,East,No
+C02218,72,79.15,5698.8,Month-to-month,No internet,No,Card,West,Yes
+C02219,21,113.32,2379.72,Two year,No internet,Yes,Bank transfer,South,No
+C02220,14,57.28,801.92,One year,Fiber optic,Yes,Electronic check,North,No
+C02221,69,70.38,4856.22,Month-to-month,DSL,Yes,Card,North,Yes
+C02222,12,81.37,976.44,Month-to-month,Fiber optic,Yes,Card,North,No
+C02223,2,71.48,142.96,One year,DSL,Yes,Bank transfer,East,No
+C02224,31,60.99,1890.69,Month-to-month,Fiber optic,No,Bank transfer,West,Yes
+C02225,29,37.92,1099.68,Month-to-month,No internet,Yes,Bank transfer,East,No
+C02226,45,60.76,2734.2,Month-to-month,DSL,No,Card,North,Yes
+C02227,64,48.38,3096.32,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C02228,68,34.01,2312.68,Month-to-month,Fiber optic,No,Card,West,No
+C02229,21,54.5,1144.5,One year,Fiber optic,No,Card,North,No
+C02230,71,48.96,3476.16,Month-to-month,DSL,No,Electronic check,East,No
+C02231,46,84.84,3902.64,One year,No internet,Yes,Bank transfer,South,No
+C02232,6,85.22,511.32,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C02233,68,52.11,3543.48,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C02234,10,66.27,662.7,Month-to-month,DSL,No,Card,East,Yes
+C02235,43,31.12,1338.16,One year,Fiber optic,No,Bank transfer,East,No
+C02236,57,61.12,3483.84,Two year,DSL,No,Electronic check,West,No
+C02237,18,80.78,1454.04,Month-to-month,Fiber optic,No,Card,East,No
+C02238,20,90.15,1803.0,Month-to-month,Fiber optic,No,Electronic check,East,No
+C02239,35,56.31,1970.85,Month-to-month,Fiber optic,No,Card,West,No
+C02240,64,95.14,6088.96,Month-to-month,No internet,No,Electronic check,East,Yes
+C02241,17,38.65,657.05,Two year,Fiber optic,No,Electronic check,East,No
+C02242,48,44.55,2138.4,Month-to-month,Fiber optic,No,Electronic check,South,No
+C02243,33,87.61,2891.13,Two year,DSL,No,Bank transfer,South,No
+C02244,9,108.76,978.84,One year,No internet,No,Electronic check,North,No
+C02245,52,82.86,4308.72,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C02246,60,71.11,4266.6,Two year,Fiber optic,Yes,Bank transfer,South,No
+C02247,42,23.71,995.82,Month-to-month,DSL,No,Electronic check,West,No
+C02248,13,27.51,357.63,One year,Fiber optic,Yes,Bank transfer,West,No
+C02249,12,74.85,898.2,Month-to-month,DSL,No,Electronic check,West,Yes
+C02250,31,64.12,1987.72,Two year,Fiber optic,No,Electronic check,South,No
+C02251,37,47.67,1763.79,Month-to-month,Fiber optic,No,Bank transfer,East,No
+C02252,40,73.44,2937.6,Month-to-month,Fiber optic,No,Card,West,No
+C02253,18,74.53,1341.54,Two year,DSL,No,Card,East,Yes
+C02254,37,92.78,3432.86,Month-to-month,Fiber optic,No,Card,East,Yes
+C02255,22,75.01,1650.22,Month-to-month,Fiber optic,Yes,Bank transfer,South,No
+C02256,50,99.02,4951.0,One year,Fiber optic,No,Bank transfer,South,No
+C02257,58,72.18,4186.44,Month-to-month,DSL,Yes,Electronic check,East,No
+C02258,47,69.46,3264.62,Two year,Fiber optic,No,Card,West,No
+C02259,1,95.41,95.41,One year,DSL,No,Card,North,No
+C02260,72,50.47,3633.84,One year,DSL,No,Bank transfer,North,No
+C02261,2,133.92,267.84,Month-to-month,Fiber optic,No,Card,North,No
+C02262,72,80.26,5778.72,Month-to-month,No internet,No,Electronic check,East,Yes
+C02263,3,80.38,241.14,Two year,No internet,No,Card,South,No
+C02264,38,83.55,3174.9,Month-to-month,Fiber optic,No,Bank transfer,South,Yes
+C02265,8,113.3,906.4,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C02266,7,89.44,626.08,Month-to-month,Fiber optic,Yes,Bank transfer,North,Yes
+C02267,50,36.69,1834.5,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C02268,53,102.88,5452.64,One year,DSL,Yes,Bank transfer,North,No
+C02269,9,64.5,580.5,One year,No internet,No,Electronic check,South,No
+C02270,71,74.36,5279.56,One year,No internet,No,Electronic check,East,No
+C02271,24,43.86,1052.64,Two year,Fiber optic,Yes,Bank transfer,North,No
+C02272,23,83.58,1922.34,Month-to-month,Fiber optic,No,Card,North,No
+C02273,22,57.67,1268.74,Month-to-month,Fiber optic,Yes,Electronic check,North,Yes
+C02274,34,74.2,2522.8,Month-to-month,DSL,Yes,Card,West,No
+C02275,13,65.75,854.75,One year,Fiber optic,Yes,Bank transfer,North,No
+C02276,31,114.35,3544.85,Month-to-month,No internet,Yes,Bank transfer,East,No
+C02277,16,115.61,1849.76,One year,No internet,No,Electronic check,East,No
+C02278,4,73.02,292.08,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C02279,27,73.41,1982.07,One year,DSL,No,Bank transfer,East,No
+C02280,49,63.78,3125.22,One year,DSL,No,Bank transfer,South,No
+C02281,55,96.33,5298.15,Two year,DSL,No,Electronic check,East,No
+C02282,26,64.76,1683.76,Month-to-month,Fiber optic,No,Bank transfer,North,Yes
+C02283,24,62.73,1505.52,Two year,Fiber optic,No,Electronic check,East,No
+C02284,57,93.53,5331.21,Month-to-month,DSL,Yes,Card,West,No
+C02285,50,60.16,3008.0,Month-to-month,Fiber optic,No,Bank transfer,North,No
+C02286,60,71.17,4270.2,Month-to-month,DSL,No,Electronic check,East,No
+C02287,66,37.21,2455.86,Month-to-month,Fiber optic,Yes,Electronic check,East,Yes
+C02288,60,87.49,5249.4,One year,DSL,No,Bank transfer,North,No
+C02289,68,114.7,7799.6,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C02290,30,87.87,2636.1,Month-to-month,Fiber optic,No,Bank transfer,East,Yes
+C02291,29,104.16,3020.64,One year,Fiber optic,No,Bank transfer,South,No
+C02292,24,53.39,1281.36,Two year,DSL,Yes,Electronic check,South,No
+C02293,17,77.2,1312.4,One year,Fiber optic,No,Electronic check,East,No
+C02294,54,51.25,2767.5,One year,DSL,No,Electronic check,East,Yes
+C02295,52,66.99,3483.48,Month-to-month,DSL,Yes,Electronic check,West,Yes
+C02296,58,88.99,5161.42,One year,Fiber optic,No,Card,North,No
+C02297,13,74.24,965.12,Month-to-month,DSL,No,Bank transfer,West,No
+C02298,36,40.92,1473.12,Month-to-month,DSL,No,Bank transfer,North,Yes
+C02299,16,43.07,689.12,Month-to-month,DSL,No,Electronic check,East,No
+C02300,65,41.61,2704.65,One year,Fiber optic,No,Card,South,No
+C02301,20,82.81,1656.2,Month-to-month,Fiber optic,No,Electronic check,North,No
+C02302,11,117.41,1291.51,One year,Fiber optic,Yes,Card,East,Yes
+C02303,42,101.97,4282.74,Month-to-month,No internet,Yes,Bank transfer,East,No
+C02304,64,30.29,1938.56,Month-to-month,No internet,Yes,Electronic check,East,No
+C02305,66,103.26,6815.16,Month-to-month,DSL,No,Card,South,No
+C02306,7,92.6,648.2,Month-to-month,Fiber optic,Yes,Card,South,No
+C02307,24,38.0,912.0,Month-to-month,DSL,No,Electronic check,East,No
+C02308,12,65.33,783.96,One year,DSL,No,Card,North,No
+C02309,23,96.1,2210.3,Month-to-month,DSL,No,Electronic check,West,No
+C02310,39,84.11,3280.29,Month-to-month,Fiber optic,No,Electronic check,East,No
+C02311,21,43.2,907.2,One year,No internet,No,Bank transfer,West,No
+C02312,5,85.44,427.2,Month-to-month,Fiber optic,No,Electronic check,North,Yes
+C02313,37,24.97,923.89,Month-to-month,Fiber optic,Yes,Card,East,Yes
+C02314,4,67.1,268.4,Month-to-month,No internet,No,Electronic check,East,Yes
+C02315,17,97.04,1649.68,Month-to-month,DSL,Yes,Card,West,No
+C02316,1,72.4,72.4,Month-to-month,Fiber optic,No,Electronic check,South,Yes
+C02317,7,61.02,427.14,One year,DSL,No,Electronic check,West,No
+C02318,32,91.57,2930.24,Month-to-month,No internet,Yes,Card,North,No
+C02319,62,93.44,5793.28,One year,Fiber optic,Yes,Electronic check,West,No
+C02320,56,100.82,5645.92,Month-to-month,DSL,No,Bank transfer,East,Yes
+C02321,8,91.24,729.92,One year,Fiber optic,No,Electronic check,West,No
+C02322,3,95.79,287.37,One year,Fiber optic,No,Bank transfer,North,Yes
+C02323,25,88.12,2203.0,Month-to-month,Fiber optic,Yes,Card,South,No
+C02324,47,77.84,3658.48,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C02325,54,73.97,3994.38,Month-to-month,Fiber optic,No,Card,East,No
+C02326,60,66.78,4006.8,Two year,Fiber optic,No,Bank transfer,North,No
+C02327,25,45.33,1133.25,Two year,DSL,Yes,Card,East,No
+C02328,13,50.98,662.74,Month-to-month,DSL,Yes,Card,South,Yes
+C02329,2,65.8,131.6,One year,DSL,No,Card,North,No
+C02330,11,77.31,850.41,Month-to-month,DSL,No,Card,East,Yes
+C02331,5,103.7,518.5,Month-to-month,Fiber optic,No,Electronic check,East,Yes
+C02332,62,71.08,4406.96,One year,Fiber optic,No,Electronic check,North,No
+C02333,20,94.08,1881.6,Month-to-month,DSL,No,Electronic check,West,No
+C02334,60,95.74,5744.4,Month-to-month,DSL,No,Card,East,No
+C02335,40,66.91,2676.4,Two year,Fiber optic,Yes,Electronic check,South,No
+C02336,39,85.08,3318.12,Month-to-month,Fiber optic,Yes,Bank transfer,West,Yes
+C02337,33,66.64,2199.12,One year,Fiber optic,No,Electronic check,West,No
+C02338,59,101.09,5964.31,Month-to-month,Fiber optic,No,Electronic check,West,Yes
+C02339,4,85.99,343.96,Month-to-month,No internet,No,Card,West,Yes
+C02340,7,45.81,320.67,Month-to-month,DSL,Yes,Electronic check,North,Yes
+C02341,31,75.55,2342.05,Two year,Fiber optic,Yes,Bank transfer,North,Yes
+C02342,29,108.26,3139.54,Month-to-month,DSL,Yes,Bank transfer,North,No
+C02343,40,68.01,2720.4,Month-to-month,DSL,No,Bank transfer,West,No
+C02344,54,81.85,4419.9,One year,Fiber optic,No,Card,South,No
+C02345,43,84.01,3612.43,Two year,Fiber optic,No,Card,South,No
+C02346,19,49.19,934.61,Two year,DSL,No,Electronic check,West,No
+C02347,24,83.24,1997.76,One year,Fiber optic,Yes,Electronic check,North,No
+C02348,55,41.34,2273.7,Month-to-month,DSL,No,Bank transfer,South,No
+C02349,15,58.24,873.6,One year,DSL,Yes,Electronic check,South,No
+C02350,37,95.67,3539.79,One year,DSL,Yes,Bank transfer,South,No
+C02351,39,79.85,3114.15,Two year,No internet,No,Card,East,Yes
+C02352,55,65.3,3591.5,One year,DSL,No,Electronic check,East,No
+C02353,52,81.82,4254.64,Month-to-month,DSL,Yes,Electronic check,South,No
+C02354,34,70.68,2403.12,Month-to-month,Fiber optic,Yes,Card,North,Yes
+C02355,23,72.28,1662.44,One year,DSL,No,Electronic check,East,No
+C02356,27,86.45,2334.15,Month-to-month,DSL,Yes,Bank transfer,East,No
+C02357,30,56.0,1680.0,Month-to-month,No internet,No,Electronic check,East,No
+C02358,16,72.89,1166.24,Month-to-month,DSL,No,Card,South,No
+C02359,46,65.13,2995.98,One year,Fiber optic,Yes,Bank transfer,West,No
+C02360,16,37.12,593.92,Two year,DSL,Yes,Card,East,No
+C02361,47,51.75,2432.25,One year,No internet,Yes,Electronic check,West,No
+C02362,55,106.5,5857.5,Two year,DSL,No,Bank transfer,East,No
+C02363,70,80.46,5632.2,One year,DSL,No,Card,South,No
+C02364,9,42.88,385.92,One year,DSL,No,Electronic check,South,No
+C02365,55,38.11,2096.05,Month-to-month,DSL,Yes,Electronic check,East,No
+C02366,7,69.53,486.71,One year,Fiber optic,No,Bank transfer,East,No
+C02367,25,106.35,2658.75,Month-to-month,Fiber optic,Yes,Electronic check,East,No
+C02368,13,67.89,882.57,Month-to-month,DSL,Yes,Electronic check,East,Yes
+C02369,12,100.75,1209.0,Month-to-month,No internet,No,Bank transfer,South,No
+C02370,13,79.74,1036.62,Two year,No internet,No,Electronic check,North,No
+C02371,4,82.37,329.48,One year,Fiber optic,Yes,Card,South,No
+C02372,60,42.61,2556.6,Two year,Fiber optic,Yes,Electronic check,West,No
+C02373,5,92.63,463.15,Two year,Fiber optic,No,Bank transfer,East,No
+C02374,29,64.63,1874.27,Two year,DSL,Yes,Card,West,No
+C02375,51,90.99,4640.49,Month-to-month,DSL,Yes,Electronic check,East,No
+C02376,72,54.09,3894.48,Two year,No internet,No,Electronic check,West,No
+C02377,62,75.9,4705.8,Two year,Fiber optic,Yes,Electronic check,North,No
+C02378,10,79.74,797.4,Two year,DSL,No,Card,East,No
+C02379,72,68.61,4939.92,Month-to-month,DSL,No,Electronic check,North,No
+C02380,48,80.9,3883.2,Month-to-month,Fiber optic,No,Electronic check,North,No
+C02381,13,66.14,859.82,Two year,No internet,No,Electronic check,North,No
+C02382,33,57.72,1904.76,Month-to-month,DSL,No,Bank transfer,South,No
+C02383,67,107.32,7190.44,Month-to-month,Fiber optic,No,Electronic check,North,No
+C02384,29,95.08,2757.32,Month-to-month,Fiber optic,Yes,Electronic check,South,No
+C02385,14,55.26,773.64,Month-to-month,No internet,Yes,Card,North,No
+C02386,64,84.51,5408.64,Month-to-month,DSL,No,Card,North,No
+C02387,69,55.66,3840.54,Two year,DSL,Yes,Electronic check,South,No
+C02388,71,45.94,3261.74,Two year,DSL,Yes,Bank transfer,South,No
+C02389,69,94.74,6537.06,Two year,Fiber optic,Yes,Card,South,No
+C02390,63,34.51,2174.13,Month-to-month,DSL,No,Card,South,No
+C02391,33,92.39,3048.87,Month-to-month,No internet,Yes,Electronic check,South,No
+C02392,14,66.44,930.16,Month-to-month,Fiber optic,No,Card,North,Yes
+C02393,45,67.35,3030.75,Month-to-month,DSL,No,Card,South,Yes
+C02394,16,81.01,1296.16,Month-to-month,Fiber optic,No,Bank transfer,West,No
+C02395,35,84.79,2967.65,One year,Fiber optic,Yes,Electronic check,North,No
+C02396,48,53.82,2583.36,Two year,Fiber optic,No,Bank transfer,North,No
+C02397,69,87.79,6057.51,Month-to-month,No internet,Yes,Bank transfer,West,No
+C02398,21,74.49,1564.29,Month-to-month,Fiber optic,No,Electronic check,East,No
+C02399,19,44.37,843.03,Month-to-month,Fiber optic,No,Bank transfer,South,No
+C02400,53,68.26,3617.78,Month-to-month,DSL,Yes,Electronic check,West,No
